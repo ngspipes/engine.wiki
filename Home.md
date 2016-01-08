@@ -16,13 +16,13 @@ This is a regular Java application packed as a JAR file, which can be downloaded
 
 ``java -jar EngineConsole.jar <path of the pipeline> <Executor name> <path to inputs> <path to outputs> <nr of cores> <gigabytes> <from> <to>``
 
-`<path of the pipeline>` -
-<Executor name> - 
-<path to inputs> - 
-<path to outputs> - 
-<nr of cores> - Optional. If not present, 1 core will be used.
-<gigabytes> - Optional. If not present, the number of gigabytes allocated to the engine will be inferred by analyzing the tools in the pipeline.  
-<from> - Optional. Determines the initial step of the pipeline. If not present, the first step will be executed.
-<to> - optional. Determines the initial step of the pipeline. If not present, the pipeline will execute all the steps.
+`<path of the pipeline>`:
+`<Executor name>`:
+`<path to inputs>`:
+`<path to outputs>`: 
+`<nr of cores>`: Optional. If not present, 1 core will be used.
+`<gigabytes>`: - Optional. If not present, the number of gigabytes allocated to the engine will be inferred by analyzing the tools in the pipeline.  
+`<from>`: Optional. Determines the initial step of the pipeline. If not present, the first step will be executed.
+`<to>`: optional. Determines the initial step of the pipeline. If not present, the pipeline will execute all the steps.
 
 ##  <a name="head2"></a>2. Engine GUI
