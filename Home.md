@@ -6,9 +6,10 @@ The _NGSPipes engine_ is available in two flavors: a command line user interface
 
 ##  <a name="head0"></a>0. Requirements
 
-The machine where _NGSPipe engine_ is to be executed has to have installed the following tools:
+The machine where _NGSPipe engine_ is to be executed needs the following tools:
 
 * Java Development Kit (http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html).
+* VirtualBox (https://www.virtualbox.org/wiki/Downloads)
 
 ##  <a name="head1"></a>1. Engine command line tool
 
