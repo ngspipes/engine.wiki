@@ -16,7 +16,7 @@ This is a regular Java application packed as a JAR file, which can be downloaded
 
 ``java -jar EngineConsole.jar <path of the pipeline> <Executor name> <path to inputs> <path to outputs> <nr of cores> <gigabytes> <from> <to>``
 
-<path of the pipeline> -
+`<path of the pipeline>` -
 <Executor name> - 
 <path to inputs> - 
 <path to outputs> - 
