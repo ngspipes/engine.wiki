@@ -1,1 +1,28 @@
-## NGSPipesEngine
+# NGSPipes engine
+
+The _NGSPipes engine_ transforms a pipeline descriptions into a sequence of calls to the designated tools. It does so by transforming the textual description into an executable pipeline, where tools are configured and executed in isolation from the remaining system environment.
+
+The _NGSPipes engine_ is available in two flavors: a command line user interface (CUI) and a graphic user interface (GUI). The first is ideal to use when running on remote servers (either physical or deployed as virtual machines in the cloud). The second one is to be used in systems where a graphical display is available.
+
+##  <a name="head0"></a>0. Requirements
+
+The machine where _NGSPipe engine_ is to be executed has to have installed the following tools:
+
+* Java Development Kit (http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html).
+
+##  <a name="head1"></a>1. Engine command line tool
+
+This is a regular Java application packed as a JAR file, which can be downloaded from here. The command line is:
+
+``java -jar EngineConsole.jar <path of the pipeline> <Executor name> <path to inputs> <path to outputs> <nr of cores> <gigabytes> <from> <to>``
+
+<path of the pipeline> -
+<Executor name> - 
+<path to inputs> - 
+<path to outputs> - 
+<nr of cores> - Optional. If not present, 1 core will be used.
+<gigabytes> - Optional. If not present, the number of gigabytes allocated to the engine will be inferred by analyzing the tools in the pipeline.  
+<from> - Optional. Determines the initial step of the pipeline. If not present, the first step will be executed.
+<to> - optional. Determines the initial step of the pipeline. If not present, the pipeline will execute all the steps.
+
+##  <a name="head2"></a>2. Engine GUI
