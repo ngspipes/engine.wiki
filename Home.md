@@ -34,3 +34,6 @@ This is a regular Java application packed as a JAR file, which can be downloaded
 `<to>`: Optional. Determines the initial step of the pipeline. If not present, the pipeline will execute all the steps.
 
 ##  <a name="head2"></a>2. Engine GUI
+
+The GUI version of the Engine allows the same operations but using a windows interface.
+
