@@ -16,13 +16,13 @@ This is a regular Java application packed as a JAR file, which can be downloaded
 
 ``java -jar EngineConsole.jar <path of the pipeline> <Executor name> <path to inputs> <path to outputs> <nr of cores> <gigabytes> <from> <to>``
 
-`<path of the pipeline>`:
+`<path of the pipeline>`: Relative ou absolute path of the pipeline description.
 
-`<Executor name>`:
+`<Executor name>`: The name of the executor. By default the `NGSPipesEngineExecutor` will be used.
 
-`<path to inputs>`:
+`<path to inputs>`: Path in the user machine where the input data files are located.
 
-`<path to outputs>`: 
+`<path to outputs>`: Path in the user machine where the output data file will be placed.
 
 `<nr of cores>`: Optional. If not present, 1 core will be used.
 
@@ -30,6 +30,6 @@ This is a regular Java application packed as a JAR file, which can be downloaded
 
 `<from>`: Optional. Determines the initial step of the pipeline. If not present, the first step will be executed.
 
-`<to>`: optional. Determines the initial step of the pipeline. If not present, the pipeline will execute all the steps.
+`<to>`: Optional. Determines the initial step of the pipeline. If not present, the pipeline will execute all the steps.
 
 ##  <a name="head2"></a>2. Engine GUI
