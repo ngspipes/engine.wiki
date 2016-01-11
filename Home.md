@@ -37,3 +37,4 @@ This is a regular Java application packed as a JAR file, which can be downloaded
 
 The GUI version of the Engine allows the same operations but using a windows interface.
 
+![Link graph](screen1.png)
