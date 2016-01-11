@@ -35,6 +35,6 @@ This is a regular Java application packed as a JAR file, which can be downloaded
 
 ##  <a name="head2"></a>2. Engine GUI
 
-The GUI version of the Engine allows the same operations but using a windows interface.
+The GUI version of the Engine allows the same operations but using a windows interface. The following figure shows a screenshot and a short description of each button.
 
-![Link graph](screen1.png)
+![Screen 1](screen1.png)
