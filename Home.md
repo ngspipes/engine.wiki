@@ -31,7 +31,7 @@ This is a regular Java application packed as a JAR file, which can be downloaded
 
 `<from>`: Optional. Determines the initial step of the pipeline. If not present, the first step will be executed.
 
-`<to>`: Optional. Determines the initial step of the pipeline. If not present, the pipeline will execute all the steps.
+`<to>`: Optional. Determines the final step of the pipeline. If not present, the pipeline will execute all the steps.
 
 ##  <a name="head2"></a>2. Engine GUI
 
