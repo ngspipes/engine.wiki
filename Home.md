@@ -10,12 +10,13 @@ The machine where _NGSPipe engine_ is to be executed needs the following tools:
 
 * Java Development Kit (http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html).
 * VirtualBox (https://www.virtualbox.org/wiki/Downloads)
+* Ensure the command `VBoxManage` can be found
 
 ##  <a name="head1"></a>1. Engine command line tool
 
 This is a regular Java application packed as a JAR file, which can be downloaded from here. The command line is:
 
-``java -jar EngineConsole.jar <path of the pipeline> <Executor name> <path to inputs> <path to outputs> <nr of cores> <gigabytes> <from> <to>``
+``java -cp ngsengine-1.0.jar ngspipesengine.console.NGSPipesEngineConsole <path of the pipeline> <Executor name> <path to inputs> <path to outputs> <nr of cores> <gigabytes> <from> <to>``
 
 `<path of the pipeline>`: Relative ou absolute path of the pipeline description.
 
@@ -35,6 +36,10 @@ This is a regular Java application packed as a JAR file, which can be downloaded
 
 ##  <a name="head2"></a>2. Engine GUI
 
-The GUI version of the Engine allows the same operations but using a windows interface. The following figure shows a screenshot and a short description of each button.
+The GUI version of the Engine allows the same operations but using a graphical interface. The tool can be executed with:
+
+``java -jar ngsengine-1.0.jar``
+
+The following figure shows a screenshot and a short description of each button.
 
 ![Screen 1](screen1.png)
