@@ -45,19 +45,19 @@ The following figure shows a screenshot and a short description of each button.
 
 There are two main tabs: **Recent pipelines** and **Engines**. The **Recent pipelines** tab lists the last pipelines loaded by the application. It also allows the [configuration](#config) of parameters for a selected pipeline. The **Engines** tab shows the previously used instances. In each engine, different tools can already be installed. The user can choose which instance to execute based on his knowledge of the pipeline.
 
-### Load pipeline
+#### Load pipeline
 
 When loading a pipeline the user chooses the file with the pipeline description, the directory at the user's computer where the results are to be written and the path from where the data is to be loaded. The user can also choose which engine instance to use.
 
 [[screen-load.png]]
 
-### <a name="config"></a>Configure pipeline
+#### <a name="config"></a>Configure pipeline
 
 When a pipeline description in already loaded by the UI, several execution parameters can be changed: paths, engine instance, memory and number of cores.
 
 [[screen-config.png]]
 
-### <a name="execute"></a>Execute pipeline
+#### <a name="execute"></a>Execute pipeline
 
 When an engine instance is selected and the "Run Pipeline" button is pressed, the UI will show the following window, where output information regarding the execution steps are presented.
 
