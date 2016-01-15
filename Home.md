@@ -21,9 +21,9 @@ This is a regular Java application packed as a JAR file, which can be downloaded
 
 `<Executor name>`: The name of the executor. By default the `NGSPipesEngineExecutor` will be used.
 
-`<path to inputs>`: Path in the user machine where the input data files are located.
+`<path to inputs>`: Absolute path at the user machine where the input data files are located.
 
-`<path to outputs>`: Path in the user machine where the output data file will be placed.
+`<path to outputs>`: Absolute path at the user machine where the output data file will be placed.
 
 `<nr of cores>`: Optional. If not present, 1 core will be used.
 
@@ -47,11 +47,13 @@ There are two main tabs: **Recent pipelines** and **Engines**. The **Recent pipe
 
 ### Load pipeline
 
-When loading a pipeline the user chooses the file with the pipeline description, the directory at the user's computer where the results are to be written and the path from where the data is to be loaded.
+When loading a pipeline the user chooses the file with the pipeline description, the directory at the user's computer where the results are to be written and the path from where the data is to be loaded. The user can also choose which engine instance to use.
 
 [[screen-load.png]]
 
 ### <a name="config"></a>Configure pipeline
+
+When a pipeline description in already loaded by the UI, several execution parameters can be changed: paths, engine instance, memory and number of cores.
 
 [[screen-config.png]]
 
