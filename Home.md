@@ -59,6 +59,8 @@ When a pipeline description in already loaded by the UI, several execution param
 
 ### <a name="execute"></a>Execute pipeline
 
+When an engine instance is selected and the "Run Pipeline" button is pressed, the UI will show the following window, where output information regarding the execution steps are presented.
+
 [[screen-execute.png]]
 
 ##  Appendix: Libraries dependencies
