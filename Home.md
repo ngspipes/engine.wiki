@@ -44,7 +44,7 @@ The following figure shows a screenshot and a short description of each button.
 
 [[screen1.png]]
 
-There are two main tabs: **Recent pipelines** and **Engines**. The **Recent pipelines** tab lists the last pipelines loaded by the application. It also allows the [configuration](config) of parameters for a selected pipeline.
+There are two main tabs: **Recent pipelines** and **Engines**. The **Recent pipelines** tab lists the last pipelines loaded by the application. It also allows the [configuration](#config) of parameters for a selected pipeline.
 
 ### Add pipeline
 
