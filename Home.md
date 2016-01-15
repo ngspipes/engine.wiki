@@ -9,8 +9,7 @@ The _NGSPipes engine_ is available in two flavors: a command line user interface
 The machine where _NGSPipe engine_ is to be executed needs the following tools:
 
 * Java Development Kit (http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html).
-* VirtualBox (https://www.virtualbox.org/wiki/Downloads)
-* Ensure the command `VBoxManage` can be found
+* VirtualBox (https://www.virtualbox.org/wiki/Downloads). NOTE: Ensure the command `VBoxManage` can be found by the *command line* of your operating system
 
 ##  <a name="head1"></a>2. Engine command line tool
 
@@ -44,9 +43,11 @@ The following figure shows a screenshot and a short description of each button.
 
 [[screen-main.png]]
 
-There are two main tabs: **Recent pipelines** and **Engines**. The **Recent pipelines** tab lists the last pipelines loaded by the application. It also allows the [configuration](#config) of parameters for a selected pipeline.
+There are two main tabs: **Recent pipelines** and **Engines**. The **Recent pipelines** tab lists the last pipelines loaded by the application. It also allows the [configuration](#config) of parameters for a selected pipeline. The **Engines** tab shows the previously used instances. In each engine, different tools can already be installed. The user can choose which instance to execute based on his knowledge of the pipeline.
 
-### Add pipeline
+### Load pipeline
+
+When loading a pipeline the user chooses the file with the pipeline description, the directory at the user's computer where the results are to be written and the path from where the data is to be loaded.
 
 [[screen-load.png]]
 
@@ -54,7 +55,7 @@ There are two main tabs: **Recent pipelines** and **Engines**. The **Recent pipe
 
 [[screen-config.png]]
 
-### Execute pipeline
+### <a name="execute"></a>Execute pipeline
 
 [[screen-execute.png]]
 
