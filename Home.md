@@ -43,3 +43,8 @@ The GUI version of the Engine allows the same operations but using a graphical i
 The following figure shows a screenshot and a short description of each button.
 
 ![Screen 1](screen1.png)
+
+##  Used libraries
+
+* JSON ()[]
+* ANTLR ()[]
