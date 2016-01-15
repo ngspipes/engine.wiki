@@ -4,7 +4,7 @@ The _NGSPipes engine_ transforms a pipeline descriptions into a sequence of call
 
 The _NGSPipes engine_ is available in two flavors: a command line user interface (CUI) and a graphic user interface (GUI). The first is ideal to use when running on remote servers (either physical or deployed as virtual machines in the cloud). The second one is to be used in systems where a graphical display is available.
 
-##  <a name="head0"></a>0. Requirements
+##  <a name="head0"></a>1. Requirements
 
 The machine where _NGSPipe engine_ is to be executed needs the following tools:
 
@@ -12,7 +12,7 @@ The machine where _NGSPipe engine_ is to be executed needs the following tools:
 * VirtualBox (https://www.virtualbox.org/wiki/Downloads)
 * Ensure the command `VBoxManage` can be found
 
-##  <a name="head1"></a>1. Engine command line tool
+##  <a name="head1"></a>2. Engine command line tool
 
 This is a regular Java application packed as a JAR file, which can be downloaded from here. The command line is:
 
@@ -34,7 +34,7 @@ This is a regular Java application packed as a JAR file, which can be downloaded
 
 `<to>`: Optional. Determines the final step of the pipeline. If not present, the pipeline will execute all the steps.
 
-##  <a name="head2"></a>2. Engine GUI
+##  <a name="head2"></a>3. Engine GUI
 
 The GUI version of the Engine allows the same operations but using a graphical interface. The tool can be executed with:
 
@@ -42,19 +42,25 @@ The GUI version of the Engine allows the same operations but using a graphical i
 
 The following figure shows a screenshot and a short description of each button. 
 
-[[screen1.png]]
+[[screen-main.png]]
 
 There are two main tabs: **Recent pipelines** and **Engines**. The **Recent pipelines** tab lists the last pipelines loaded by the application. It also allows the [configuration](#config) of parameters for a selected pipeline.
 
 ### Add pipeline
 
+[[screen-load.png]]
+
 ### <a name="config"></a>Configure pipeline
+
+[[screen-config.png]]
 
 ### Execute pipeline
 
+[[screen-execute.png]]
 
+##  Appendix: Libraries dependencies
 
-##  Used libraries
+The _NGSPipes engine_ is dependent of the following libraries:
 
-* JSON ()[]
-* ANTLR ()[]
+* JSON (JSON-java)[http://www.json.org/java/index.html]
+* ANTLR - ANother Tool for Language Recognition (ANTLR-complete)[http://www.antlr.org/download.html]
