@@ -1,8 +1,10 @@
 # NGSPipes engine
 
-The _NGSPipes engine_ transforms a pipeline descriptions into a sequence of calls to the designated tools. It does so by transforming the textual description into an executable pipeline, where tools are configured and executed in isolation from the remaining system environment.
+The _NGSPipes engine_ transforms a pipeline description into a sequence of calls to the designated tools. It does so by transforming the textual description into an executable pipeline, where tools are configured and executed in isolation from the remaining system environment.
 
 The _NGSPipes engine_ is available in two flavors: a command line user interface (CUI) and a graphic user interface (GUI). The first is ideal to use when running on remote servers (either physical or deployed as virtual machines in the cloud). The second one is to be used in systems where a graphical display is available.
+
+The following sections show how run the engine, which is available [where](url-engine-jar). To build from source code please follow these [instructions](https://github.com/ngspipes/engine/wiki/Instructions-to-build-NGS-Pipes-Engine-from-source-code).
 
 ##  <a name="head0"></a>1. Requirements
 
