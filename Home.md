@@ -13,7 +13,7 @@ The machine where _NGSPipe engine_ is to be executed needs the following tools:
 * Java Development Kit (http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html).
 * VirtualBox (https://www.virtualbox.org/wiki/Downloads). NOTE: Ensure the command `VBoxManage` can be found by the *command line* of your operating system
 
-##  <a name="head0"></a>2. Download NGSPipes Engine and installation
+##  <a name="head0"></a>2. Download NGSPipes Engine
 
 The _NGSPipes engine_ is made of a regular Java application and a VirtualBox's compliant image. To deploy this in your system:
 * download the compressed file from [here](https://drive.google.com/drive/folders/0B05WAal0CKo3bnVxX3U3eFlObWM)
