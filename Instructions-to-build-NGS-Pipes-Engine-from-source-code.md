@@ -2,7 +2,7 @@
 
 ### Requirements 
 
-No specific tools must be installed to build the _NGSPipes engine_. The code is available at a git hub repository, which can be downloaded as a zip. 
+No specific tools must be installed to build the _NGSPipes engine_. The code is available at git hub repository, which can be downloaded as a zip. 
 
 The  source code repository can also be *cloned*. In the last case, the [git version control tool](https://git-scm.com/downloads) must be installed first.
 
