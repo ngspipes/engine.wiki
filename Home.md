@@ -50,7 +50,7 @@ This is a regular Java application packed as a JAR file, which can be downloaded
 
 *Linux*
 
-```c:\work>./run.sh pipeline.pipes E:\work\research\ngspipes\inputs E:\work\research\ngspipes\outputs```
+```$./run.sh pipeline.pipes E:\work\research\ngspipes\inputs E:\work\research\ngspipes\outputs```
 
 *OSX*
 
