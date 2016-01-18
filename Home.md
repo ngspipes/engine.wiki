@@ -4,9 +4,9 @@ The _NGSPipes engine_ starts with a pipeline description and transform it into a
 
 The _NGSPipes engine_ is available in two flavors: a command line user interface (CUI) and a graphic user interface (GUI). The first is ideal to use when running on remote servers (either physical or deployed as virtual machines in the cloud). The second one is to be used in systems where a graphical display is available.
 
-The following sections show how to run the engine, which is available [here](https://drive.google.com/drive/folders/0B05WAal0CKo3bnVxX3U3eFlObWM). To build from source code please follow these [instructions](https://github.com/ngspipes/engine/wiki/Instructions-to-build-NGS-Pipes-Engine-from-source-code).
+The following sections show how to run the engine. To build from source code please follow these [instructions](https://github.com/ngspipes/engine/wiki/Instructions-to-build-NGS-Pipes-Engine-from-source-code).
 
-##  <a name="head0"></a>1. Requirements
+##  <a name="head0"></a>1. Requirements to run the NGSPipes Engine
 
 The machine where _NGSPipe engine_ is to be executed needs the following tools:
 
@@ -24,7 +24,8 @@ The _NGSPipes engine_ is made of a regular Java application and a VirtualBox's c
 
 This is a regular Java application packed as a JAR file, which can be downloaded from here. To run, use the following command line at the working directory:
 
-``run.bat <path of the pipeline> <path to inputs> <path to outputs> <Executor name> <nr of cores> <gigabytes> <from> <to>``
+``run.bat <path of the pipeline> <path to inputs> <path to outputs> 
+  <Executor name> <nr of cores> <gigabytes> <from> <to>``
 
 `<path of the pipeline>`: Relative ou absolute path of the pipeline description.
 
