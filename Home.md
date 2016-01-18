@@ -46,11 +46,11 @@ This is a regular Java application packed as a JAR file, which can be downloaded
 
 *Windows*
 
-``c:\work>run.bat pipeline.pipes E:\work\research\ngspipes\inputs E:\work\research\ngspipes\outputs``
+```c:\work>run.bat pipeline.pipes E:\work\research\ngspipes\inputs E:\work\research\ngspipes\outputs```
 
 *Linux*
 
-``c:\work>./run.sh pipeline.pipes E:\work\research\ngspipes\inputs E:\work\research\ngspipes\outputs``
+```c:\work>./run.sh pipeline.pipes E:\work\research\ngspipes\inputs E:\work\research\ngspipes\outputs```
 
 *OSX*
 
