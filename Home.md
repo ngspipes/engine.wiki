@@ -4,7 +4,7 @@ The _NGSPipes engine_ starts with a pipeline description and transform it into a
 
 The _NGSPipes engine_ is available in two flavors: a command line user interface (CUI) and a graphic user interface (GUI). The first is ideal to use when running on remote servers (either physical or deployed as virtual machines in the cloud). The second one is to be used in systems where a graphical display is available.
 
-The following sections show how to run the engine, which is available [here](url-engine-jar). To build from source code please follow these [instructions](https://github.com/ngspipes/engine/wiki/Instructions-to-build-NGS-Pipes-Engine-from-source-code).
+The following sections show how to run the engine, which is available [here](https://drive.google.com/drive/folders/0B05WAal0CKo3bnVxX3U3eFlObWM). To build from source code please follow these [instructions](https://github.com/ngspipes/engine/wiki/Instructions-to-build-NGS-Pipes-Engine-from-source-code).
 
 ##  <a name="head0"></a>1. Requirements
 
@@ -16,7 +16,7 @@ The machine where _NGSPipe engine_ is to be executed needs the following tools:
 ##  <a name="head0"></a>2. Download NGSPipes Engine and installation
 
 The _NGSPipes engine_ is made of a regular Java application and a VirtualBox's compliant image. To deploy this in your system:
-* download the compressed file from [here](all-in-one-zip)
+* download the compressed file from [here](https://drive.google.com/drive/folders/0B05WAal0CKo3bnVxX3U3eFlObWM)
 * uncompress to your work directory
 * follow the instructions bellow to either run in a system in a [text console](#console) or with a [graphical interface](#ui).
 
