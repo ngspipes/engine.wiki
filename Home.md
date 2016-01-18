@@ -24,7 +24,7 @@ The _NGSPipes engine_ is made of a regular Java application and a VirtualBox's c
 
 This is a regular Java application packed as a JAR file, which can be downloaded from here. The command line is:
 
-``java -cp ngsengine-1.0.jar;. ngspipesengine.console.NGSPipesEngineConsole <path of the pipeline> <path to inputs> <path to outputs> <Executor name> <nr of cores> <gigabytes> <from> <to>``
+``run.bat <path of the pipeline> <path to inputs> <path to outputs> <Executor name> <nr of cores> <gigabytes> <from> <to>``
 
 `<path of the pipeline>`: Relative ou absolute path of the pipeline description.
 
@@ -42,6 +42,16 @@ This is a regular Java application packed as a JAR file, which can be downloaded
 
 `<to>`: Optional. Determines the final step of the pipeline. If not present, the pipeline will execute all the steps.
 
+#### Example
+
+*Windows* 
+``c:\work>run.bat pipeline.pipes E:\work\research\ngspipes\inputs E:\work\research\ngspipes\outputs``
+
+*Linux*
+``c:\work>./run.sh pipeline.pipes E:\work\research\ngspipes\inputs E:\work\research\ngspipes\outputs``
+
+*OSX*
+``...``
 
 ##  <a name="ui"></a>4. Engine GUI
 
