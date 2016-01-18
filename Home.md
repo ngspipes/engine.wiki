@@ -1,10 +1,10 @@
 # NGSPipes engine
 
-The _NGSPipes engine_ transforms a pipeline description into a sequence of calls to the designated tools. It does so by transforming the textual description into an executable pipeline, where tools are configured and executed in isolation from the remaining system environment.
+The _NGSPipes engine_ starts with a pipeline description and transform it into a sequence of calls to the designated tools. After this, _NGSPipes engine_ automatically configures and executes each tool in isolation from the remaining system environment (using a dedicated virtual machine).
 
 The _NGSPipes engine_ is available in two flavors: a command line user interface (CUI) and a graphic user interface (GUI). The first is ideal to use when running on remote servers (either physical or deployed as virtual machines in the cloud). The second one is to be used in systems where a graphical display is available.
 
-The following sections show how run the engine, which is available [where](url-engine-jar). To build from source code please follow these [instructions](https://github.com/ngspipes/engine/wiki/Instructions-to-build-NGS-Pipes-Engine-from-source-code).
+The following sections show how to run the engine, which is available [here](url-engine-jar). To build from source code please follow these [instructions](https://github.com/ngspipes/engine/wiki/Instructions-to-build-NGS-Pipes-Engine-from-source-code).
 
 ##  <a name="head0"></a>1. Requirements
 
@@ -13,29 +13,11 @@ The machine where _NGSPipe engine_ is to be executed needs the following tools:
 * Java Development Kit (http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html).
 * VirtualBox (https://www.virtualbox.org/wiki/Downloads). NOTE: Ensure the command `VBoxManage` can be found by the *command line* of your operating system
 
-##  <a name="head1"></a>2. Engine command line tool
+##  <a name="head0"></a>2. Download NGSPipes Engine and installation
 
-This is a regular Java application packed as a JAR file, which can be downloaded from here. The command line is:
+The _NGSPipes engine_ is made of a regular Java application and a VirtualBox's compliant image. To deploy this in your system simply download the compressed file from [here](all-in-one-zip), uncompress to your work directory, and follow the instructions bellow to either run in a system with a [graphical interface](#ui) or in a [text console](#console).
 
-``java -cp ngsengine-1.0.jar;. ngspipesengine.console.NGSPipesEngineConsole <path of the pipeline> <Executor name> <path to inputs> <path to outputs> <nr of cores> <gigabytes> <from> <to>``
-
-`<path of the pipeline>`: Relative ou absolute path of the pipeline description.
-
-`<Executor name>`: The name of the executor. By default the `NGSPipesEngineExecutor` will be used.
-
-`<path to inputs>`: Absolute path at the user machine where the input data files are located.
-
-`<path to outputs>`: Absolute path at the user machine where the output data file will be placed.
-
-`<nr of cores>`: Optional. If not present, 1 core will be used.
-
-`<gigabytes>`: Optional. If not present, the number of gigabytes allocated to the engine will be inferred by analyzing the tools in the pipeline.  
-
-`<from>`: Optional. Determines the initial step of the pipeline. If not present, the first step will be executed.
-
-`<to>`: Optional. Determines the final step of the pipeline. If not present, the pipeline will execute all the steps.
-
-##  <a name="head2"></a>3. Engine GUI
+##  <a name="ui"></a>3. Engine GUI
 
 The GUI version of the Engine allows the same operations but using a graphical interface. The tool can be executed with:
 
@@ -64,6 +46,30 @@ When a pipeline description in already loaded by the UI, several execution param
 When an engine instance is selected and the "Run Pipeline" button is pressed, the UI will show the following window, where output information regarding the execution steps are presented.
 
 [[screen-execute.png]]
+
+##  <a name="console"></a>4. Engine command line tool
+
+This is a regular Java application packed as a JAR file, which can be downloaded from here. The command line is:
+
+``java -cp ngsengine-1.0.jar;. ngspipesengine.console.NGSPipesEngineConsole <path of the pipeline> <Executor name> <path to inputs> <path to outputs> <nr of cores> <gigabytes> <from> <to>``
+
+`<path of the pipeline>`: Relative ou absolute path of the pipeline description.
+
+`<Executor name>`: The name of the executor. By default the `NGSPipesEngineExecutor` will be used.
+
+`<path to inputs>`: Absolute path at the user machine where the input data files are located.
+
+`<path to outputs>`: Absolute path at the user machine where the output data file will be placed.
+
+`<nr of cores>`: Optional. If not present, 1 core will be used.
+
+`<gigabytes>`: Optional. If not present, the number of gigabytes allocated to the engine will be inferred by analyzing the tools in the pipeline.  
+
+`<from>`: Optional. Determines the initial step of the pipeline. If not present, the first step will be executed.
+
+`<to>`: Optional. Determines the final step of the pipeline. If not present, the pipeline will execute all the steps.
+
+
 
 ##  Appendix: Libraries dependencies
 
