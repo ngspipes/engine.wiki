@@ -22,7 +22,7 @@ The _NGSPipes engine_ is made of a regular Java application and a VirtualBox's c
 
 ##  <a name="console"></a>3. Engine command line tool
 
-This is a regular Java application packed as a JAR file, which can be downloaded from here. The command line is:
+This is a regular Java application packed as a JAR file, which can be downloaded from here. To run, use the following command line at the working directory:
 
 ``run.bat <path of the pipeline> <path to inputs> <path to outputs> <Executor name> <nr of cores> <gigabytes> <from> <to>``
 
@@ -58,7 +58,7 @@ This is a regular Java application packed as a JAR file, which can be downloaded
 
 ##  <a name="ui"></a>4. Engine GUI
 
-The GUI version of the Engine allows the same operations but using a graphical interface. The tool can be executed with:
+The GUI version of the Engine allows the same operations but using a graphical interface. The tool can be executed in the file explorer (with a *double-click*) or with the following command:
 
 ``java -jar ngsengine-1.0.jar``
 
