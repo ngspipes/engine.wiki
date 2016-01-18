@@ -25,7 +25,7 @@ The _NGSPipes engine_ is made of a regular Java application and a VirtualBox's c
 This is a regular Java application packed as a JAR file, which can be downloaded from here. To run, use the following command line at the working directory:
 
 ``run.bat <path of the pipeline> <path to inputs> <path to outputs> 
-  <Executor name> <nr of cores> <gigabytes> <from> <to>``
+      <Executor name> <nr of cores> <gigabytes> <from> <to>``
 
 `<path of the pipeline>`: Relative ou absolute path of the pipeline description.
 
