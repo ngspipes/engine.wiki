@@ -52,6 +52,7 @@ This is a regular Java application packed as a JAR file, which can be downloaded
 *Linux/OSX*
 
 ```$chmod +x run.sh```
+
 ```$./run.sh pipeline.pipes E:\work\research\ngspipes\inputs E:\work\research\ngspipes\outputs```
 
 ##  <a name="ui"></a>4. Engine GUI
