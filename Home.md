@@ -10,8 +10,8 @@ The following sections show how to run the engine. To build from source code ple
 
 The machine where _NGSPipe engine_ is to be executed needs the following tools:
 
-* Java Development Kit (http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html).
-* VirtualBox (https://www.virtualbox.org/wiki/Downloads). NOTE: Ensure the command `VBoxManage` can be found by the *command line* of your operating system
+* Java 8 Development Kit (http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html).
+* VirtualBox version >= 5.0 (https://www.virtualbox.org/wiki/Downloads). NOTE: Ensure the command `VBoxManage` can be found by the *command line* of your operating system
 
 ##  <a name="head0"></a>2. Download NGSPipes Engine
 
