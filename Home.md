@@ -29,8 +29,6 @@ This is a regular Java application packed as a JAR file, which can be downloaded
 
 `<path of the pipeline>`: Relative ou absolute path of the pipeline description.
 
-`<Executor name>`: The name of the executor. By default the `NGSPipesEngineExecutor` will be used.
-
 `<path to inputs>`: Absolute path at the user machine where the input data files are located.
 
 `<path to outputs>`: Absolute path at the user machine where the output data file will be placed.
