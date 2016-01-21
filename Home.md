@@ -16,7 +16,7 @@ The machine where _NGSPipe engine_ is to be executed needs the following tools:
 ##  <a name="head0"></a>2. Download NGSPipes Engine
 
 The _NGSPipes engine_ is made of a regular Java application and a VirtualBox's compliant image. To deploy this in your system:
-* download the compressed file from [here](https://drive.google.com/drive/folders/0B05WAal0CKo3bnVxX3U3eFlObWM)
+* download the compressed file from [here](http://link.inesc-id.pt/pipes/NGSPipesEngineExecutor.zip)
 * uncompress to your work directory
 * follow the instructions bellow to either run in a system in a [text console](#console) or with a [graphical interface](#ui).
 
