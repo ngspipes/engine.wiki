@@ -51,7 +51,7 @@ This is a regular Java application packed as a JAR file, which can be downloaded
 
 ```$chmod +x run.sh```
 
-```$./run.sh pipeline.pipes E:\work\research\ngspipes\inputs E:\work\research\ngspipes\outputs```
+```$./run.sh pipeline.pipes /work/research/ngspipes/inputs /work/research/ngspipes/outputs```
 
 ##  <a name="ui"></a>4. Engine GUI
 
