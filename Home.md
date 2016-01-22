@@ -22,7 +22,11 @@ The _NGSPipes engine_ is made of a regular Java application and a VirtualBox's c
 
 ##  <a name="console"></a>3. Engine command line tool
 
+*dividir em duas secção, uma de utilização simples com o run.bat e outra onde se indica o nome da imagem*
+
 This is a regular Java application packed as a JAR file, which can be downloaded from here. To run, use the following command line at the working directory:
+
+*criar novo batch onde é passado o nome da imagem*
 
 ``run.bat <path of the pipeline> <path to inputs> <path to outputs> 
       <Executor name> <nr of cores> <gigabytes> <from> <to>``
