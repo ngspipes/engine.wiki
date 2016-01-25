@@ -6,18 +6,26 @@ The _NGSPipes engine_ is available in two flavors: a command line user interface
 
 The following sections show how to run the engine. To build from source code please follow these [instructions](https://github.com/ngspipes/engine/wiki/Instructions-to-build-NGS-Pipes-Engine-from-source-code).
 
-##  <a name="head0"></a>1. Requirements to run the NGSPipes Engine
+## Index
+
+1. [Requirements to run the NGSPipes Engine](#requirements)
+1. [Install NGSPipes Engine](#install)
+1. Engine command line tool
+   1. [Command line tool](#console)
+   1. [User Interface tool](#ui)
+
+##  <a name="requirements"></a>1. Requirements to run the NGSPipes Engine
 
 The machine where _NGSPipe engine_ is to be executed needs the following tools:
 
 * Java 8 Development Kit (http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html).
 * VirtualBox version >= 5.0 (https://www.virtualbox.org/wiki/Downloads). NOTE: Ensure the command `VBoxManage` can be found by the *command line* of your operating system
 
-##  <a name="head0"></a>2. Download NGSPipes Engine
+##  <a name="install"></a>2. Install NGSPipes Engine
 
-The _NGSPipes engine_ is made of a regular Java application and a VirtualBox's compliant image. To deploy this in your system:
-* download the compressed file from [here](http://link.inesc-id.pt/pipes/NGSPipesEngineExecutor.zip)
-* uncompress to your work directory
+The _NGSPipes engine_ is made of a regular Java application and a VirtualBox's compliant image (also known as _executor_). To deploy this in your system:
+1. Download [editor-1.0-zip](http://link.inesc-id.pt/pipes/engine/engine-1.0.zip) from our file server and uncompress to a working directory ('WD')
+* download the compressed file from [here](http://link.inesc-id.pt/pipes/NGSPipesEngineExecutor.zip) and uncompress to your work directory ('WD')
 * follow the instructions bellow to either run in a system in a [text console](#console) or with a [graphical interface](#ui).
 
 ##  <a name="console"></a>3. Engine command line tool
