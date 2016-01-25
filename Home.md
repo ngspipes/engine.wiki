@@ -39,14 +39,15 @@ This is a regular Java application packed as a JAR file. To run, use the followi
 
 1. Windows:
 
-``_WD_\engine-1.0\bin\engine.bat <path of the pipeline> <path to inputs> <path to outputs> 
+``engine-1.0\bin\engine.bat <path of the pipeline> <path to inputs> <path to outputs> 
       <Executor name> <nr of cores> <gigabytes> <from> <to>``
 
 1. OSX/Linux
 
-``_WD_\engine-1.0\bin\engine <path of the pipeline> <path to inputs> <path to outputs> 
+``engine-1.0/bin/engine <path of the pipeline> <path to inputs> <path to outputs> 
       <Executor name> <nr of cores> <gigabytes> <from> <to>``
 
+The command line tool accepts the following parameters:
 
 `<path of the pipeline>`: Relative ou absolute path of the pipeline description.
 
@@ -66,13 +67,11 @@ This is a regular Java application packed as a JAR file. To run, use the followi
 
 *Windows*
 
-```c:\work>run.bat pipeline.pipes E:\work\research\ngspipes\inputs E:\work\research\ngspipes\outputs```
+```c:\engine-1.0\bin\engine.bat pipeline.pipes E:\work\research\ngspipes\inputs E:\work\research\ngspipes\outputs```
 
-*Linux/OSX*
+*OSX/Linux*
 
-```$chmod +x run.sh```
-
-```$./run.sh pipeline.pipes /work/research/ngspipes/inputs /work/research/ngspipes/outputs```
+```$/engine-1.0/bin/engine pipeline.pipes /work/research/ngspipes/inputs /work/research/ngspipes/outputs```
 
 ##  <a name="ui"></a>4. Engine GUI
 
