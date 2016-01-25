@@ -28,20 +28,25 @@ The machine where _NGSPipe engine_ is to be executed needs the following tools:
 ##  <a name="install"></a>2. Install NGSPipes Engine
 
 The _NGSPipes engine_ is made of a regular Java application and a VirtualBox's compliant image (also known as _executor_). To deploy this in your system:
-1. Download [editor-1.0-zip](http://link.inesc-id.pt/pipes/engine/engine-1.0.zip) from our file server and uncompress to a working directory ('WD')
-* download the compressed file from [here](http://link.inesc-id.pt/pipes/NGSPipesEngineExecutor.zip) and uncompress to your work directory ('WD')
-* follow the instructions bellow to either run in a system in a [text console](#console) or with a [graphical interface](#ui).
+
+1. Download [engine-1.0-zip](http://link.inesc-id.pt/pipes/engine/engine-1.0.zip) from our file server and uncompress to a working directory (`WD`)
+1. download the _executor_ image from [here](http://link.inesc-id.pt/pipes/NGSPipesEngineExecutor.zip) and uncompress to your work directory (`WD`)
+1. follow the instructions bellow to either run in a system in a [text console](#console) or with a [graphical interface](#ui).
 
 ##  <a name="console"></a>3. Engine command line tool
 
-*dividir em duas secção, uma de utilização simples com o run.bat e outra onde se indica o nome da imagem*
+This is a regular Java application packed as a JAR file. To run, use the following command line at the working directory (`WD`):
 
-This is a regular Java application packed as a JAR file, which can be downloaded from here. To run, use the following command line at the working directory:
+1. Windows:
 
-*criar novo batch onde é passado o nome da imagem*
-
-``run.bat <path of the pipeline> <path to inputs> <path to outputs> 
+``_WD_\engine-1.0\bin\engine.bat <path of the pipeline> <path to inputs> <path to outputs> 
       <Executor name> <nr of cores> <gigabytes> <from> <to>``
+
+1. OSX/Linux
+
+``_WD_\engine-1.0\bin\engine <path of the pipeline> <path to inputs> <path to outputs> 
+      <Executor name> <nr of cores> <gigabytes> <from> <to>``
+
 
 `<path of the pipeline>`: Relative ou absolute path of the pipeline description.
 
