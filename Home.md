@@ -85,7 +85,7 @@ WD/engine-1.0\bin\engine-ui.bat
 
 WD/engine-1.0/bin/engine-ui
 
-The following figure shows a screenshot and a short description of each button. 
+The following image shows a screenshot of the main windows and a short description of each button. 
 
 [[screen-main.png]]
 
