@@ -9,9 +9,13 @@ The following sections show how to run the engine. To build from source code ple
 ## Index
 
 1. [Requirements to run the NGSPipes Engine](#requirements)
+
 1. [Install NGSPipes Engine](#install)
-1. Engine command line tool
+
+1. Run the NGSPipes Engine
+
    1. [Command line tool](#console)
+
    1. [User Interface tool](#ui)
 
 ##  <a name="requirements"></a>1. Requirements to run the NGSPipes Engine
