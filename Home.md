@@ -39,39 +39,35 @@ This is a regular Java application packed as a JAR file. To run, use the followi
 
 #### Windows:
 
-``engine-1.0\bin\engine.bat <path of the pipeline> <path to inputs> <path to outputs> 
-      <Executor name> <nr of cores> <gigabytes> <from> <to>``
+``engine-1.0\bin\engine.bat <mandatory arguments> [<optional arguments>]``
 
 #### OSX/Linux
 
-``engine-1.0/bin/engine <path of the pipeline> <path to inputs> <path to outputs> 
-      <Executor name> <nr of cores> <gigabytes> <from> <to>``
+``engine-1.0/bin/engine <mandatory arguments> [<optional arguments>]``
 
-The command line tool accepts the following parameters:
+The command line tool has the following mandatory parameters :
 
-`<path of the pipeline>`: Relative ou absolute path of the pipeline description.
+-pipes <arg>      Relative ou absolute path of the pipeline description (mandatory)
+-in <arg>         Absolute path at the user machine where the input data files are located (mandatory)
+-out <arg>        Absolute path at the user machine where the output data file will be placed (mandatory)
 
-`<path to inputs>`: Absolute path at the user machine where the input data files are located.
+The command line tool has the following *optional* parameters :
 
-`<path to outputs>`: Absolute path at the user machine where the output data file will be placed.
-
-`<nr of cores>`: Optional. If not present, 1 core will be used.
-
-`<gigabytes>`: Optional. If not present, the number of gigabytes allocated to the engine will be inferred by analyzing the tools in the pipeline.  
-
-`<from>`: Optional. Determines the initial step of the pipeline. If not present, the first step will be executed.
-
-`<to>`: Optional. Determines the final step of the pipeline. If not present, the pipeline will execute all the steps.
+ -cpus <arg>       Assigned cores. Default is 1 cpu.
+ -mem <arg>        Assigned memory (in Gigabytes). If not present, the number of gigabytes allocated to the engine will be inferred by analyzing the tools in the pipeline.  
+ -from <arg>       Initial pipeline step. If not present, the first step will be executed.
+ -to <arg>         Final pipeline step. If not present, the pipeline will execute all the steps.
+ -executor <arg>   Executor image name. If not present, uses the image located at WD/NGSPipesEngineExecutor
 
 #### Example
 
 *Windows*
 
-```c:\engine-1.0\bin\engine.bat pipeline.pipes E:\work\research\ngspipes\inputs E:\work\research\ngspipes\outputs```
+```c:\engine-1.0\bin\engine.bat -in e:\work\research\inputs -out e:\work\research\outputs -pipes pipeline.pipes```
 
 *OSX/Linux*
 
-```$/engine-1.0/bin/engine pipeline.pipes /work/research/ngspipes/inputs /work/research/ngspipes/outputs```
+```$/engine-1.0/bin/engine -in e:\work\research\inputs -out e:\work\research\outputs -pipes pipeline.pipes```
 
 ##  <a name="ui"></a>4. Engine GUI
 
