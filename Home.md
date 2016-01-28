@@ -73,7 +73,7 @@ The command line tool has the following *optional* parameters :
 
 *OSX/Linux*
 
-```$/engine-1.0/bin/engine -in e:\work\research\inputs -out e:\work\research\outputs -pipes pipeline.pipes```
+```$engine-1.0/bin/engine -in /Users/username/WorkingDirectory/Inputs/ -out /Users/username/WorkingDirectory/Outputs -pipes pipeline.pipes```
 
 ##  <a name="ui"></a>4. Engine GUI
 
