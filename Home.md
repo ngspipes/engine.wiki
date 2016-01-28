@@ -47,7 +47,7 @@ This is a regular Java application packed as a JAR file. To run, use the followi
 
 The command line tool has the following mandatory parameters :
 
-`-pipes` <arg>      Relative ou absolute path of the pipeline description (mandatory). This file must be a  `.pipes` file, where the pipeline is written using the NGSPipes language.
+`-pipes` <arg>      Relative ou absolute path of the pipeline description (mandatory). This file must be a .pipes extension file, where the pipeline is written using the NGSPipes language.
 
 `-in` <arg>         Absolute path at the user machine where the input data files are located (mandatory).
 
