@@ -14,5 +14,5 @@ To build the _NGSPipes engine_ follow these steps:
    * `cd main`
    * `git submodule init`
    * `git submodule update`
-   * `gradlew build` --> This will install [Gradle](http://gradle.org/whygradle-build-automation/), if necessary.
+   * `gradlew build` (This will install [Gradle](http://gradle.org/whygradle-build-automation/), if necessary)
 * To generate the `engine-1.0.zip` and `editor-1.0.zip` distributions files, run `gradlew distZip`, at `main` directory.
