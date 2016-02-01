@@ -69,11 +69,11 @@ The command line tool has the following *optional* parameters :
 
 *Windows*
 
-```c:\engine-1.0\bin\engine.bat -in e:\work\research\inputs -out e:\work\research\outputs -pipes pipeline.pipes```
+```e:\work\engine-1.0\bin\engine.bat -in e:\work\research\inputs -out e:\work\research\outputs -pipes e:\work\research\pipeline.pipes```
 
 *OSX/Linux*
 
-```$engine-1.0/bin/engine -in /Users/username/WorkingDirectory/Inputs/ -out /Users/username/WorkingDirectory/Outputs -pipes pipeline.pipes```
+```$engine-1.0/bin/engine -in /Users/username/WorkingDirectory/Inputs/ -out /Users/username/WorkingDirectory/Outputs -pipes /Users/username/WorkingDirectory/pipeline.pipes```
 
 ##  <a name="ui"></a>4. Engine GUI
 
