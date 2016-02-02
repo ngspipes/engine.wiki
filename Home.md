@@ -81,11 +81,11 @@ The GUI version of the _NGSPipes Engine_ allows the same operations but using a 
 
 #### Windows
 
-WD/engine-1.0\bin\engine-ui.bat
+``WD/engine-1.0\bin\engine-ui.bat``
 
 #### OSX/Linux
 
-WD/engine-1.0/bin/engine-ui
+``WD/engine-1.0/bin/engine-ui``
 
 The following image shows a screenshot of the main windows and a short description of each button. 
 
