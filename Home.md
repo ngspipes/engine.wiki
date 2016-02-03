@@ -129,24 +129,19 @@ The following use case executes the pipeline described at the [DSL section](http
 
 Initial steps of the output should look like this:
 
-```Loading engine directories```
-```Loading engine resources```
-```Using classpath C:/Users/user/NGSPipes/Engine/dsl-1.0.jar;C:/Users/user/NGSPipes/Engine/repository-1.0.jar
-```Getting engine requirements```
-```Getting clone engine```
-```Clonning engine```
-```...... Clonning engine```
-```...... Clonning engine```
-```...... Clonning engine```
-```...... Clonning engine```
-```...... Clonning engine```
-```...... Clonning engine```
-```...... Clonning engine```
-```...... Clonning engine```
-```...... Clonning engine```
-```Configurating engine```
-```Starting execute engine```
-```Booting engine and installing necessary packages```
+```Loading engine directories
+Loading engine resources
+Using classpath C:/Users/user/NGSPipes/Engine/dsl-1.0.jar;C:/Users/user/NGSPipes/Engine/repository-1.0.jar
+Getting engine requirements
+Getting clone engine
+Clonning engine
+...... Clonning engine
+...... Clonning engine
+...... Clonning engine
+...... Clonning engine
+Configurating engine
+Starting execute engine
+Booting engine and installing necessary packages```
 
 Note that the cloning step only happens in the first execution of the engine. During the first execution of a given *pipeline* the engine will download and install the required tools. An example of output is presented next:
 
