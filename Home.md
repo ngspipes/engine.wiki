@@ -16,9 +16,9 @@ The following sections show how to run the engine. To build from source code ple
 
    3.1. [Command line tool](#console)
 
-   3.2. [Use case](#usecase)
+   3.2. [User Interface tool](#ui)
 
-   3.3. [User Interface tool](#ui)
+   3.3. [Use case](#usecase)
 
 ##  <a name="requirements"></a>1. Requirements to run the NGSPipes Engine
 
@@ -130,29 +130,17 @@ The following use case executes the pipeline described at the [DSL section](http
 Initial steps of the output should look like this:
 
 ```Loading engine directories
-
 Loading engine resources
-
 Using classpath C:/Users/user/NGSPipes/Engine/dsl-1.0.jar;C:/Users/user/NGSPipes/Engine/repository-1.0.jar
-
 Getting engine requirements
-
 Getting clone engine
-
 Clonning engine
-
 ...... Clonning engine
-
 ...... Clonning engine
-
 ...... Clonning engine
-
 ...... Clonning engine
-
 Configurating engine
-
 Starting execute engine
-
 Booting engine and installing necessary packages```
 
 Note that the cloning step only happens in the first execution of the engine. During the first execution of a given *pipeline* the engine will download and install the required tools. An example of output is presented next:
