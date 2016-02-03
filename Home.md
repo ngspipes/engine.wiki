@@ -12,7 +12,7 @@ The following sections show how to run the engine. To build from source code ple
 
 1. [Install NGSPipes Engine](#install)
 
-1. Run the NGSPipes Engine
+1. [Run the NGSPipes Engine](#engine)
 
    1. [Command line tool](#console)
 
@@ -35,7 +35,11 @@ The _NGSPipes engine_ is made of a regular Java application and a VirtualBox's c
 1. download the _executor_ image from [here](http://link.inesc-id.pt/pipes/NGSPipesEngineExecutor.zip) and uncompress to your work directory (`WD`)
 1. follow the instructions bellow to either run in a system in a [text console](#console) or with a [graphical interface](#ui).
 
-##  <a name="console"></a>3. Engine command line tool
+##  <a name="engine"></a>3. Run the NGSPipes Engine
+
+The engine is provider as a console application or a graphical user interface application.
+
+### <a name="engine"></a>Engine command line tool
 
 This is a regular Java application packed as a JAR file. To run, use the following command line at the working directory (`WD`):
 
@@ -77,11 +81,7 @@ The command line tool has the following *optional* parameters :
 
 ```$engine-1.0/bin/engine -in /Users/username/WorkingDirectory/Inputs/ -out /Users/username/WorkingDirectory/Outputs -pipes /Users/username/WorkingDirectory/pipeline.pipes```
 
-##  <a name="usecase"></a>4. Use case
-
-
-
-##  <a name="ui"></a>5. Engine GUI
+###  <a name="ui"></a> Engine GUI
 
 The GUI version of the _NGSPipes Engine_ allows the same operations but using a graphical interface. When installed at a working directory (`WD`), the tool can be executed in the file explorer of your operating system:
 
@@ -116,6 +116,8 @@ When a pipeline description in already loaded by the UI, several execution param
 When an engine instance is selected and the "Run Pipeline" button is pressed, the UI will show the following window, where output information regarding the execution steps are presented.
 
 [[screen-execute.png]]
+
+###  <a name="usecase"></a> Use case
 
 
 
