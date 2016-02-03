@@ -16,7 +16,7 @@ The following sections show how to run the engine. To build from source code ple
 
    1. [Command line tool](#console)
 
-       1. Use case
+   1. [Use case](#usecase)
 
    1. [User Interface tool](#ui)
 
@@ -77,7 +77,11 @@ The command line tool has the following *optional* parameters :
 
 ```$engine-1.0/bin/engine -in /Users/username/WorkingDirectory/Inputs/ -out /Users/username/WorkingDirectory/Outputs -pipes /Users/username/WorkingDirectory/pipeline.pipes```
 
-##  <a name="ui"></a>4. Engine GUI
+##  <a name="usecase"></a>4. Use case
+
+
+
+##  <a name="ui"></a>5. Engine GUI
 
 The GUI version of the _NGSPipes Engine_ allows the same operations but using a graphical interface. When installed at a working directory (`WD`), the tool can be executed in the file explorer of your operating system:
 
