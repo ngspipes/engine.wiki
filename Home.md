@@ -10,15 +10,15 @@ The following sections show how to run the engine. To build from source code ple
 
 1. [Requirements to run the NGSPipes Engine](#requirements)
 
-1. [Install NGSPipes Engine](#install)
+2. [Install NGSPipes Engine](#install)
 
-1. [Run the NGSPipes Engine](#engine)
+3. [Run the NGSPipes Engine](#engine)
 
-   1. [Command line tool](#console)
+   3.1. [Command line tool](#console)
 
-   1. [Use case](#usecase)
+   3.2. [Use case](#usecase)
 
-   1. [User Interface tool](#ui)
+   3.3. [User Interface tool](#ui)
 
 ##  <a name="requirements"></a>1. Requirements to run the NGSPipes Engine
 
@@ -39,7 +39,7 @@ The _NGSPipes engine_ is made of a regular Java application and a VirtualBox's c
 
 The engine is provider as a console application or a graphical user interface application.
 
-### <a name="engine"></a>Engine command line tool
+### <a name="engine"></a>3.1 Engine command line tool
 
 This is a regular Java application packed as a JAR file. To run, use the following command line at the working directory (`WD`):
 
@@ -81,7 +81,7 @@ The command line tool has the following *optional* parameters :
 
 ```$engine-1.0/bin/engine -in /Users/username/WorkingDirectory/Inputs/ -out /Users/username/WorkingDirectory/Outputs -pipes /Users/username/WorkingDirectory/pipeline.pipes```
 
-###  <a name="ui"></a> Engine GUI
+###  <a name="ui"></a>3.2. Engine GUI
 
 The GUI version of the _NGSPipes Engine_ allows the same operations but using a graphical interface. When installed at a working directory (`WD`), the tool can be executed in the file explorer of your operating system:
 
@@ -117,9 +117,48 @@ When an engine instance is selected and the "Run Pipeline" button is pressed, th
 
 [[screen-execute.png]]
 
-###  <a name="usecase"></a> Use case
+###  <a name="usecase"></a>3.3. Use case
 
+The following use case executes the pipeline described at the [DSL section](https://github.com/ngspipes/dsl/wiki#head3).
 
+1. Download the pipeline here and copy it to your working directory. The following examples assume the working directory is `c:\ngspipes`.
+2. Download the input data here and place it at your `input` directory (`c:\ngspipes\input`).
+3. At your working directory run the *engine*:
+
+   ```c:\ngspipes\engine-1.0\bin\engine.bat -in c:\ngspipes\inputs -out c:\ngspipes\outputs -pipes c:\ngspipes\pipeline.pipes
+
+Initial steps of the output should look like this:
+
+```Loading engine directories```
+```Loading engine resources```
+```Using classpath C:/Users/user/NGSPipes/Engine/dsl-1.0.jar;C:/Users/user/NGSPipes/Engine/repository-1.0.jar
+```Getting engine requirements```
+```Getting clone engine```
+```Clonning engine```
+```...... Clonning engine```
+```...... Clonning engine```
+```...... Clonning engine```
+```...... Clonning engine```
+```...... Clonning engine```
+```...... Clonning engine```
+```...... Clonning engine```
+```...... Clonning engine```
+```...... Clonning engine```
+```Configurating engine```
+```Starting execute engine```
+```Booting engine and installing necessary packages```
+
+Note that the cloning step only happens in the first execution of the engine. During the first execution of a given *pipeline* the engine will download and install the required tools. An example of output is presented next:
+
+```TRACE    :: STARTED ::```
+```TRACE   Running -> Step : 1 Tool : Trimmomatic Command : trimmomatic```
+```INFO    Executing : sudo docker run -v /home/ngspipes/Inputs/:/shareInputs/:rw -v /home/ngspipes/Outputs/:/shareOutputs/:rw ngspipes/trimmomatic0.33 java -jar trimmomatic-0.33.jar SE -phred33 /shareInputs/ERR406040.fastq /shareOutputs/ERR406040.filtered.fastq  ILLUMINACLIP:/shareInputs/adapters/TruSeq3-SE.fa:2:30:10 SLIDINGWINDOW:4:15 LEADING:3 TRAILING:3   MINLEN:36```
+```INFO    Unable to find image 'ngspipes/trimmomatic0.33:latest' locally```
+```INFO    latest: Pulling from ngspipes/trimmomatic0.33```
+```INFO    511136ea3c5a: Pulling fs layer```
+```INFO    6cf3f4911f80: Download complete```
+```INFO    Digest: sha256:44f1dea760903cdce1d75c4c9b2bd37803be2e0fbbb9e960cd8ff27048cbb997```
+```INFO    Status: Downloaded newer image for ngspipes/trimmomatic0.33:latest```
 
 ##  Appendix: Libraries dependencies
 
