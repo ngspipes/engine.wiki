@@ -148,7 +148,8 @@ Booting engine and installing necessary packages
 
 Note that the cloning step only happens in the first execution of the engine. During the first execution of a given *pipeline* the engine will download and install the required tools. An example of output is presented next:
 
-```TRACE    :: STARTED ::
+```
+TRACE    :: STARTED ::
 TRACE   Running -> Step : 1 Tool : Trimmomatic Command : trimmomatic
 INFO    Executing : sudo docker run -v /home/ngspipes/Inputs/:/shareInputs/:rw -v /home/ngspipes/Outputs/:/shareOutputs/:rw ngspipes/trimmomatic0.33 java -jar trimmomatic-0.33.jar SE -phred33 /shareInputs/ERR406040.fastq /shareOutputs/ERR406040.filtered.fastq  ILLUMINACLIP:/shareInputs/adapters/TruSeq3-SE.fa:2:30:10 SLIDINGWINDOW:4:15 LEADING:3 TRAILING:3   MINLEN:36
 INFO    Unable to find image 'ngspipes/trimmomatic0.33:latest' locally
