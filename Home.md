@@ -53,7 +53,7 @@ This is a regular Java application packed as a JAR file. To run, use the followi
 
 #### Parameters
 
-The command line tool has the following mandatory parameters :
+* The command line tool has the following mandatory parameters :
 
 `-pipes` <arg>      Relative ou absolute path of the pipeline description (mandatory). This file must be a .pipes extension file, where the pipeline is written using the NGSPipes language.
 
@@ -61,7 +61,7 @@ The command line tool has the following mandatory parameters :
 
 `-out` <arg>        Absolute path at the user machine where the output data file will be placed (mandatory).
 
-The command line tool has the following *optional* parameters :
+* The command line tool has the following *optional* parameters :
 
  `-cpus` <arg>       Assigned cores. Default is 1 cpu.
 
