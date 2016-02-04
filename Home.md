@@ -45,11 +45,11 @@ This is a regular Java application packed as a JAR file. To run, use the followi
 
 #### Windows:
 
-``engine-1.0\bin\engine.bat <mandatory arguments> [<optional arguments>]``
+``c:\WD>engine-1.0\bin\engine.bat <mandatory arguments> [<optional arguments>]``
 
 #### OSX/Linux
 
-``engine-1.0/bin/engine <mandatory arguments> [<optional arguments>]``
+``user@machine:/home/WD$ engine-1.0/bin/engine <mandatory arguments> [<optional arguments>]``
 
 The command line tool has the following mandatory parameters :
 
@@ -71,15 +71,6 @@ The command line tool has the following *optional* parameters :
 
  `-executor` <arg>   Executor image name. If not present, uses the image located at WD/NGSPipesEngineExecutor.
 
-#### Example
-
-*Windows*
-
-```e:\work\engine-1.0\bin\engine.bat -in e:\work\research\inputs -out e:\work\research\outputs -pipes e:\work\research\pipeline.pipes```
-
-*OSX/Linux*
-
-```$engine-1.0/bin/engine -in /Users/username/WorkingDirectory/Inputs/ -out /Users/username/WorkingDirectory/Outputs -pipes /Users/username/WorkingDirectory/pipeline.pipes```
 
 ###  <a name="ui"></a>3.2. Engine GUI
 
@@ -127,14 +118,18 @@ The following use case executes the pipeline described in the [DSL section](http
 c:\ngspipes\inputs
    |-- allrefs.fna.pro
    |-- ERR406040.fastq
-   |-- \adapters\
+   |-- \adapters
       |-- TruSeq2-PE.fa
       |-- TruSeq3-SE.fa
 ```
 3. Create the `outputs` directory (`c:\ngspipes\outputs`)
 4. Execute the *engine* at your working directory using the following command line:
 
-``c:\ngspipes\engine-1.0\bin\engine.bat -in c:\ngspipes\inputs -out c:\ngspipes\outputs -pipes c:\ngspipes\pipeline.pipes``
+#### Windows
+``c:\ngspipes>engine-1.0\bin\engine.bat -in c:\ngspipes\inputs -out c:\ngspipes\outputs -pipes c:\ngspipes\pipeline.pipes``
+
+####OSX/Linux
+``c:\ngspipes>engine-1.0\bin\engine.bat -in c:\ngspipes\inputs -out c:\ngspipes\outputs -pipes c:\ngspipes\pipeline.pipes``
 
 Initial steps of the output will look like this:
 
@@ -178,7 +173,7 @@ This is will produce the following files at your working directory:
 ```
 c:\ngspipes\output
    |-- ERR406040.filtered.fastq
-   |-- \velvetdir\
+   |-- \velvetdir
       |-- Log
       |-- Roadmaps
       |-- Sequences
