@@ -51,6 +51,8 @@ This is a regular Java application packed as a JAR file. To run, use the followi
 
 ``user@machine:/home/WD$ engine-1.0/bin/engine <mandatory arguments> [<optional arguments>]``
 
+#### Parameters
+
 The command line tool has the following mandatory parameters :
 
 `-pipes` <arg>      Relative ou absolute path of the pipeline description (mandatory). This file must be a .pipes extension file, where the pipeline is written using the NGSPipes language.
@@ -83,6 +85,8 @@ The GUI version of the _NGSPipes Engine_ allows the same operations but using a 
 #### OSX/Linux
 
 ``WD/engine-1.0/bin/engine-ui``
+
+#### Screen shots
 
 The following image shows a screenshot of the main windows and a short description of each button. 
 
