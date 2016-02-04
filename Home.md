@@ -121,17 +121,18 @@ When an engine instance is selected and the "Run Pipeline" button is pressed, th
 
 The following use case executes the pipeline described in the [DSL section](https://github.com/ngspipes/dsl/wiki#head3) using the console version of *NGSEngine*.
 
-1. Download the pipeline [here](#link) and save it to your working directory. The following examples assume the working directory is `c:\ngspipes`, named `pipeline.pipes`.
-2. Download the input data [here](#link) and place it at your `input` directory (e.g. `c:\ngspipes\input`). The directory content will look like:
+1. Download the pipeline [here](#link) and save it as `pipeline.pipes` to the working directory. The following examples assume the working directory is `c:\ngspipes`.
+2. Download the input data [here](#link) and place it at `inputs` directory (other name can be chosen). The directory content will look like:
 ```
-c:\ngspipes\input
+c:\ngspipes\inputs
    |-- allrefs.fna.pro
    |-- ERR406040.fastq
    |-- \adapters\
       |-- TruSeq2-PE.fa
       |-- TruSeq3-SE.fa
 ```
-3. Execute the *engine* at your working directory, pointing the output to `c:\ngspipes\outputs`:
+3. Create the `outputs` directory (`c:\ngspipes\outputs`)
+4. Execute the *engine* at your working directory using the following command line:
 
 ``c:\ngspipes\engine-1.0\bin\engine.bat -in c:\ngspipes\inputs -out c:\ngspipes\outputs -pipes c:\ngspipes\pipeline.pipes``
 
@@ -174,7 +175,6 @@ INFO    TrimmomaticSE: Started with arguments: -phred33 /shareInputs/ERR406040.f
 ```
 
 This is will produce the following files at your working directory:
-
 ```
 c:\ngspipes\output
    |-- ERR406040.filtered.fastq
@@ -183,6 +183,7 @@ c:\ngspipes\output
       |-- Roadmaps
       |-- Sequences
 ```
+
 ##  Appendix: Libraries dependencies
 
 The _NGSPipes engine_ is dependent of the following libraries:
