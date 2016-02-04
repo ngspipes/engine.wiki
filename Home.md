@@ -119,10 +119,10 @@ When an engine instance is selected and the "Run Pipeline" button is pressed, th
 
 ###  <a name="usecase"></a>3.3. Use case
 
-The following use case executes the pipeline described in the [DSL section](https://github.com/ngspipes/dsl/wiki#head3).
+The following use case executes the pipeline described in the [DSL section](https://github.com/ngspipes/dsl/wiki#head3) using the console version of *NGSEngine*.
 
-1. Download the pipeline [here](#link) and copy it to your working directory. The following examples assume the working directory is `c:\ngspipes`.
-2. Download the input data [here](#link) and place it at your `input` directory (`c:\ngspipes\input`). The directory content will look like:
+1. Download the pipeline [here](#link) and save it to your working directory. The following examples assume the working directory is `c:\ngspipes`, named `pipeline.pipes`.
+2. Download the input data [here](#link) and place it at your `input` directory (e.g. `c:\ngspipes\input`). The directory content will look like:
 ```
 c:\ngspipes\input
    |-- allrefs.fna.pro
@@ -131,7 +131,7 @@ c:\ngspipes\input
       |-- TruSeq2-PE.fa
       |-- TruSeq3-SE.fa
 ```
-3. Execute the *engine* at your working directory:
+3. Execute the *engine* at your working directory, pointing the output to `c:\ngspipes\outputs`:
 
 ``c:\ngspipes\engine-1.0\bin\engine.bat -in c:\ngspipes\inputs -out c:\ngspipes\outputs -pipes c:\ngspipes\pipeline.pipes``
 
