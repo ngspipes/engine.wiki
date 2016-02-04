@@ -125,13 +125,11 @@ The following use case executes the pipeline described in the [DSL section](http
 2. Download the input data [here](#link) and place it at your `input` directory (`c:\ngspipes\input`). The directory content will look like:
 ```
 c:\ngspipes\input
-   |
-   -- \adapters
-      |
-      -- TruSeq2-PE.fa
-      -- TruSeq3-SE.fa
-   -- allrefs.fna.pro
-   -- ERR406040.fastq
+   |-- allrefs.fna.pro
+   |-- ERR406040.fastq
+   |-- \adapters\
+      |-- TruSeq2-PE.fa
+      |-- TruSeq3-SE.fa
 ```
 3. Execute the *engine* at your working directory:
 
@@ -175,7 +173,16 @@ INFO    TrimmomaticSE: Started with arguments: -phred33 /shareInputs/ERR406040.f
 ...
 ```
 
+This is will produce the following files at your working directory:
 
+```
+c:\ngspipes\output
+   |-- ERR406040.filtered.fastq
+   |-- \velvetdir\
+      |-- Log
+      |-- Roadmaps
+      |-- Sequences
+```
 ##  Appendix: Libraries dependencies
 
 The _NGSPipes engine_ is dependent of the following libraries:
