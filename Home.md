@@ -123,11 +123,11 @@ The following use case executes the pipeline described at the [DSL section](http
 
 1. Download the pipeline here and copy it to your working directory. The following examples assume the working directory is `c:\ngspipes`.
 2. Download the input data here and place it at your `input` directory (`c:\ngspipes\input`).
-3. At your working directory run the *engine*:
+3. Execute the *engine* at your working directory:
 
-   ```c:\ngspipes\engine-1.0\bin\engine.bat -in c:\ngspipes\inputs -out c:\ngspipes\outputs -pipes c:\ngspipes\pipeline.pipes
+``c:\ngspipes\engine-1.0\bin\engine.bat -in c:\ngspipes\inputs -out c:\ngspipes\outputs -pipes c:\ngspipes\pipeline.pipes``
 
-Initial steps of the output should look like this:
+Initial steps of the output will look like this:
 
 ```
 Loading engine directories
@@ -146,18 +146,22 @@ Booting engine and installing necessary packages
 ...
 ```
 
-Note that the cloning step only happens in the first execution of the engine. During the first execution of a given *pipeline* the engine will download and install the required tools. An example of output is presented next:
+Note that the cloning step only happens in the first execution of the engine. On the other hand, during the first execution of a given *pipeline*, the engine will download and install the required tools. An example of output for when this is necessary is presented for the *Trimmomatic* tool:
 
 ```
+...
 TRACE    :: STARTED ::
 TRACE   Running -> Step : 1 Tool : Trimmomatic Command : trimmomatic
 INFO    Executing : sudo docker run -v /home/ngspipes/Inputs/:/shareInputs/:rw -v /home/ngspipes/Outputs/:/shareOutputs/:rw ngspipes/trimmomatic0.33 java -jar trimmomatic-0.33.jar SE -phred33 /shareInputs/ERR406040.fastq /shareOutputs/ERR406040.filtered.fastq  ILLUMINACLIP:/shareInputs/adapters/TruSeq3-SE.fa:2:30:10 SLIDINGWINDOW:4:15 LEADING:3 TRAILING:3   MINLEN:36
 INFO    Unable to find image 'ngspipes/trimmomatic0.33:latest' locally
 INFO    latest: Pulling from ngspipes/trimmomatic0.33
 INFO    511136ea3c5a: Pulling fs layer
+INFO    e977d53b9210: Pulling fs layer
+INFO    c9fa20ecce88: Pulling fs layer
 INFO    6cf3f4911f80: Download complete
 INFO    Digest: sha256:44f1dea760903cdce1d75c4c9b2bd37803be2e0fbbb9e960cd8ff27048cbb997
 INFO    Status: Downloaded newer image for ngspipes/trimmomatic0.33:latest
+INFO    TrimmomaticSE: Started with arguments: -phred33 /shareInputs/ERR406040.fastq /shareOutputs/ERR406040.filtered.fastq ILLUMINACLIP:/shareInputs/adapters/TruSeq3-SE.fa:2:30:10 SLIDINGWINDOW:4:15 LEADING:3 TRAILING:3 MINLEN:36
 ...
 ```
 
