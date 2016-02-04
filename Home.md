@@ -135,6 +135,8 @@ c:\ngspipes\inputs
 ####OSX/Linux
 ``c:\ngspipes>engine-1.0\bin\engine.bat -in c:\ngspipes\inputs -out c:\ngspipes\outputs -pipes c:\ngspipes\pipeline.pipes``
 
+####Example and description of output messages
+
 Initial steps of the output will look like this:
 
 ```
