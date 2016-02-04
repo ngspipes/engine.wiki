@@ -116,9 +116,9 @@ When an engine instance is selected and the "Run Pipeline" button is pressed, th
 
 The following use case executes the pipeline described in the [DSL section](https://github.com/ngspipes/dsl/wiki#head3) using the console version of *NGSEngine*. The tools' repository used in the pipeline is [https://github.com/ngspipes/repository](https://github.com/ngspipes/repository). It has metadata for the tools *Trimmomatic*, *Velvet* and *Blast*.
 
-1. Check if the [requirements](#requirements) are met and that the engine and executor image are [installed](#install).
-2. Download the pipeline [here](#link) and save it as `pipeline.pipes` to the working directory. The following examples assume the working directory is `c:\ngspipes`.
-3. Download the input data [here](#link) and place it at `inputs` directory (other name can be chosen). The directory content will look like:
+* Check if the [requirements](#requirements) are met and that the engine and executor image are [installed](#install).
+* Download the pipeline [here](#link) and save it as `pipeline.pipes` to the working directory. The following examples assume the working directory is `c:\ngspipes`.
+* Download the input data [here](#link) and place it at `inputs` directory (other name can be chosen). The directory content will look like:
 ```
 c:\ngspipes\inputs
    |-- allrefs.fna.pro
@@ -127,13 +127,13 @@ c:\ngspipes\inputs
       |-- TruSeq2-PE.fa
       |-- TruSeq3-SE.fa
 ```
-4. Create the `outputs` directory (`c:\ngspipes\outputs`)
-5. Execute the *engine* at your working directory using the following command line:
+* Create the `outputs` directory (`c:\ngspipes\outputs`)
+* Execute the *engine* at your working directory using the following command line:
 
 #### Windows
 ``c:\ngspipes>engine-1.0\bin\engine.bat -in c:\ngspipes\inputs -out c:\ngspipes\outputs -pipes c:\ngspipes\pipeline.pipes``
 
-####OSX/Linux
+#### OSX/Linux
 ``c:\ngspipes>engine-1.0\bin\engine.bat -in c:\ngspipes\inputs -out c:\ngspipes\outputs -pipes c:\ngspipes\pipeline.pipes``
 
 ####Example and description of output messages
