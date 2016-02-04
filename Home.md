@@ -178,7 +178,7 @@ INFO    TrimmomaticSE: Started with arguments: -phred33 /shareInputs/ERR406040.f
 
 Note that this tool was previously *dockerized* by the NGSPipes team. For other tools, such as Velvet or Blast, there is already public Docker images which the example pipeline will use. 
 
-When the engine stops execution the following files will be at the working directory:
+When the execution stops the following files will be at the working directory:
 ```
 c:\ngspipes\output
    |-- ERR406040.filtered.fastq
