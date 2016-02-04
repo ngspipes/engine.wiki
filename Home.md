@@ -180,7 +180,7 @@ Note that this tool was previously *dockerized* by the NGSPipes team. For other 
 
 When the execution stops the following files will be at the working directory:
 ```
-c:\ngspipes\output
+c:\ngspipes\outputs
    |-- ERR406040.filtered.fastq
    |-- \velvetdir
       |-- Log
