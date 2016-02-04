@@ -114,7 +114,7 @@ When an engine instance is selected and the "Run Pipeline" button is pressed, th
 
 ###  <a name="usecase"></a>3.3. Use case
 
-The following use case executes the pipeline described in the [DSL section](https://github.com/ngspipes/dsl/wiki#head3) using the console version of *NGSEngine*.
+The following use case executes the pipeline described in the [DSL section](https://github.com/ngspipes/dsl/wiki#head3) using the console version of *NGSEngine*. The tools' repository used in the pipeline is [https://github.com/ngspipes/repository](https://github.com/ngspipes/repository). It has the proper configuration for tools *Trimmomatic*, *Velvet* and *Blast*.
 
 1. Download the pipeline [here](#link) and save it as `pipeline.pipes` to the working directory. The following examples assume the working directory is `c:\ngspipes`.
 2. Download the input data [here](#link) and place it at `inputs` directory (other name can be chosen). The directory content will look like:
