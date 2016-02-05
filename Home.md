@@ -100,13 +100,13 @@ When loading a pipeline the user chooses the file with the pipeline description,
 
 [[screen-load.png]]
 
-#### <a name="config"></a>Configure pipeline
+#### Configure pipeline
 
 When a pipeline description in already loaded by the UI, several execution parameters can be changed: paths, engine instance, memory and number of cores.
 
 [[screen-config.png]]
 
-#### <a name="execute"></a>Execute pipeline
+#### Execute pipeline
 
 When an engine instance is selected and the "Run Pipeline" button is pressed, the UI will show the following window, where output information regarding the execution steps are presented.
 
