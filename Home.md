@@ -82,7 +82,7 @@ This is a regular Java application packed as a JAR file. To run, use the followi
 
 * The command line tool has the following *optional* parameters :
 
- `-cpus` <arg>       Assigned cores. Default is 1 cpu.
+ `-cpus` <arg>       Assigned cores. Default is 2 CPUs.
 
  `-mem` <arg>        Assigned memory (in Gigabytes). If not present, the number of gigabytes allocated to the engine will be inferred by analyzing the tools in the pipeline.  
 
@@ -168,7 +168,7 @@ c:\ngspipes\inputs
 ``c:\ngspipes>engine-1.0\bin\engine.bat -in c:\ngspipes\inputs -out c:\ngspipes\outputs -pipes c:\ngspipes\pipeline.pipes``
 
 #### OSX/Linux
-``c:\ngspipes>engine-1.0\bin\engine.bat -in c:\ngspipes\inputs -out c:\ngspipes\outputs -pipes c:\ngspipes\pipeline.pipes``
+``ngs@server:/home/ngspipes$engine-1.0/bin/engine -in /home/ngspipes/inputs -out /home/ngspipes/outputs -pipes /home/ngspipes/pipeline.pipes``
 
 #### Example and description of output messages
 
@@ -213,26 +213,36 @@ INFO    TrimmomaticSE: Started with arguments: -phred33 /shareInputs/ERR406040.f
 ...
 ```
 
-Note that this tool was previously *dockerized* by the NGSPipes team. For other tools, such as Velvet or Blast, there is already public Docker images which the example pipeline will use. 
+Note that this tool was previously *dockerized* by the NGSPipes team. For other tools, such as Velvet or Blast, there is already public Docker images which the example pipeline uses. 
 
-When the execution stops the following files will be at the working directory:
+When the execution finish, the following files will be at the working directory:
 ```
 c:\ngspipes\outputs
    |-- allrefs.phr
    |-- allrefs.pin
    |-- allrefs.psq
+   |-- blast.out
    |-- filtered.fastq
    |-- velvetdir/
       |-- Log
       |-- Roadmaps
       |-- Sequences
+      |-- contigs.fa
+      |-- LastGrpah
+      |-- stats.txt
 ```
 
 #### Execution times
 
 <a href="#exectimes"></a>
 
-The above example was executed using several hardware configurations and operating systems. The execution time was measured in *cold* and *warm* start situations. Cold start happens when the engine is executed the first time after installation. Warm start represents the situation when a pipeline is being re-executed and no updates are necessary to the tools.
+The above example was executed using several hardware configurations and operating systems. The pipeline was executed with the command line:
+
+```
+ngs@server:/home/ngspipes$engine-1.0/bin/engine -in /home/ngspipes/inputs -out /home/ngspipes/outputs -pipes /home/ngspipes/pipeline.pipes
+```
+
+The folowing table shows execution times measured on *cold* and *warm* start situations. Cold start happens when the engine is executed the first time after installation. Warm start represents the situation when a pipeline is being re-executed and no updates are necessary to the tools.
 
 | OS      | CPU           | RAM (GB) | Disk | Download speed* | Cold start | Warm start |
 |---------|---------------|----------|------|-----------------|------------|------------|
@@ -242,7 +252,7 @@ The above example was executed using several hardware configurations and operati
 
 <sub>(*) [http://www.speedtest.net/](http://www.speedtest.net/)</sub>
 
-As expected, a cold start takes an extra time because of intial setup and download of the tools used in the [pipeline](https://link.inesc-id.pt/pipes/example/pipeline.pipes). Warm start is the common execution scenario, where times can vary depending on:
+As expected, a cold start takes an extra time because of intial setup and download of the tools used in the [pipeline](https://link.inesc-id.pt/pipes/example/pipeline.pipes). Warm start is the common execution scenario. These values can vary depending on:
 
 * the size of the input data;
 * the number of tools and commands used in pipeline;
