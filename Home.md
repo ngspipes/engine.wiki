@@ -146,11 +146,12 @@ The following use case executes the pipeline described in the [DSL section](http
 * Download the pipeline [here](https://link.inesc-id.pt/pipes/example/pipeline.pipes) and save it as `pipeline.pipes` to the working directory. The following examples assume the working directory is `c:\ngspipes`.
 * Download the input data [here](https://link.inesc-id.pt/pipes/example/) (*Deep sequencing within the Streptococcus pneumoniae antibiotic resistant pandemic clone PMEN1*) and place it at `inputs` directory (other name can be chosen). Extra information on how this data was obtained can be obtained [here](https://link.inesc-id.pt/pipes/data/).
 
-After these steps the directory content will look like:
+After unziping file `ERR406040.fastq.zip` the directory content will look like:
 
 ```
 c:\ngspipes\inputs
-   |-- ERR406040.fastq.zip 
+   |-- allrefs.fna.pro 
+   |-- ERR406040.fastq
    |-- NexteraPE-PE.fa
    |-- TruSeq2-PE.fa
    |-- TruSeq2-SE.fa   
@@ -158,8 +159,8 @@ c:\ngspipes\inputs
    |-- TruSeq3-PE-2.fa
    |-- TruSeq3-PE.fa
    |-- TruSeq3-SE.fa 
-   |-- allrefs.fna.pro 
 ```
+
 * Create the `outputs` directory (`c:\ngspipes\outputs`)
 * Execute the *engine* at your working directory using the following command line:
 
@@ -169,7 +170,7 @@ c:\ngspipes\inputs
 #### OSX/Linux
 ``c:\ngspipes>engine-1.0\bin\engine.bat -in c:\ngspipes\inputs -out c:\ngspipes\outputs -pipes c:\ngspipes\pipeline.pipes``
 
-####Example and description of output messages
+#### Example and description of output messages
 
 Initial steps of the output will look like this:
 
@@ -221,7 +222,7 @@ c:\ngspipes\outputs
    |-- allrefs.pin
    |-- allrefs.psq
    |-- filtered.fastq
-   |-- \velvetdir
+   |-- velvetdir/
       |-- Log
       |-- Roadmaps
       |-- Sequences
