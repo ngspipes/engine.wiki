@@ -144,7 +144,10 @@ The following use case executes the pipeline described in the [DSL section](http
 
 * Check if the [requirements](#requirements) are met and that the engine and executor image are [installed](#install).
 * Download the pipeline [here](https://link.inesc-id.pt/pipes/example/pipeline.pipes) and save it as `pipeline.pipes` to the working directory. The following examples assume the working directory is `c:\ngspipes`.
-* Download the input data [here](https://link.inesc-id.pt/pipes/example/) and place it at `inputs` directory (other name can be chosen). The directory content will look like:
+* Download the input data [here](https://link.inesc-id.pt/pipes/example/) (**Deep sequencing within the Streptococcus pneumoniae antibiotic resistant pandemic clone PMEN1**) and place it at `inputs` directory (other name can be chosen). Extra information on how this data was obtained can be obtained [here](https://link.inesc-id.pt/pipes/data/).
+
+After these steps the directory content will look like:
+
 ```
 c:\ngspipes\inputs
    |-- ERR406040.fastq.zip 
@@ -225,7 +228,7 @@ c:\ngspipes\outputs
 
 <a href="#exectimes"></a>
 
-The above example was executed using several hardware configurations and operating systems. The execution time was measured in *cold* and *warm* start situations. Cold start happens when the engine is executed the first time after installation. Warm start represents the situation when a pipeline is being re-executed and no updates are applied to the tools.
+The above example was executed using several hardware configurations and operating systems. The execution time was measured in *cold* and *warm* start situations. Cold start happens when the engine is executed the first time after installation. Warm start represents the situation when a pipeline is being re-executed and no updates are necessary to the tools.
 
 | OS      | CPU           | RAM (GB) | Disk | Download speed* | Cold start | Warm start |
 |---------|---------------|----------|------|-----------------|------------|------------|
