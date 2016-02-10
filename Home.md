@@ -104,7 +104,7 @@ The GUI version of the _NGSPipes Engine_ allows the same operations but using a 
 
 #### Windows
 
-``WD/engine-1.0\bin\engine-ui.bat``
+``WD\engine-1.0\bin\engine-ui.bat``
 
 #### OSX/Linux
 
@@ -141,15 +141,19 @@ When an engine instance is selected and the "Run Pipeline" button is pressed, th
 The following use case executes the pipeline described in the [DSL section](https://github.com/ngspipes/dsl/wiki#head3) using the console version of *NGSEngine*. The tools' repository used in the pipeline is [https://github.com/ngspipes/repository](https://github.com/ngspipes/repository). It has metadata for the tools *Trimmomatic*, *Velvet* and *Blast*.
 
 * Check if the [requirements](#requirements) are met and that the engine and executor image are [installed](#install).
-* Download the pipeline [here](#link) and save it as `pipeline.pipes` to the working directory. The following examples assume the working directory is `c:\ngspipes`.
-* Download the input data [here](#link) and place it at `inputs` directory (other name can be chosen). The directory content will look like:
+* Download the pipeline [here](https://link.inesc-id.pt/pipes/example/pipeline.pipes) and save it as `pipeline.pipes` to the working directory. The following examples assume the working directory is `c:\ngspipes`.
+* Download the input data [here](https://link.inesc-id.pt/pipes/example/) and place it at `inputs` directory (other name can be chosen). The directory content will look like:
 ```
 c:\ngspipes\inputs
-   |-- allrefs.fna.pro
-   |-- ERR406040.fastq
-   |-- \adapters
-      |-- TruSeq2-PE.fa
-      |-- TruSeq3-SE.fa
+   |-- ERR406040.fastq.zip 
+   |-- NexteraPE-PE.fa
+   |-- TruSeq2-PE.fa
+   |-- TruSeq2-SE.fa   
+   |-- TruSeq3-SE.fa
+   |-- TruSeq3-PE-2.fa
+   |-- TruSeq3-PE.fa
+   |-- TruSeq3-SE.fa 
+   |-- allrefs.fna.pro 
 ```
 * Create the `outputs` directory (`c:\ngspipes\outputs`)
 * Execute the *engine* at your working directory using the following command line:
@@ -175,6 +179,8 @@ Clonning engine
 ...... Clonning engine
 ...... Clonning engine
 ...... Clonning engine
+...... Clonning engine
+...... Clonning engine
 Configurating engine
 Starting execute engine
 Booting engine and installing necessary packages
@@ -193,6 +199,7 @@ INFO    latest: Pulling from ngspipes/trimmomatic0.33
 INFO    511136ea3c5a: Pulling fs layer
 INFO    e977d53b9210: Pulling fs layer
 INFO    c9fa20ecce88: Pulling fs layer
+...
 INFO    6cf3f4911f80: Download complete
 INFO    Digest: sha256:44f1dea760903cdce1d75c4c9b2bd37803be2e0fbbb9e960cd8ff27048cbb997
 INFO    Status: Downloaded newer image for ngspipes/trimmomatic0.33:latest
@@ -205,12 +212,24 @@ Note that this tool was previously *dockerized* by the NGSPipes team. For other 
 When the execution stops the following files will be at the working directory:
 ```
 c:\ngspipes\outputs
-   |-- ERR406040.filtered.fastq
+   |-- allrefs.phr
+   |-- allrefs.pin
+   |-- allrefs.psq
    |-- \velvetdir
       |-- Log
-      |-- Roadmaps
-      |-- Sequences
 ```
+
+#### Execution times
+
+The above example was executed using several hardware configurations and operating systems. The execution time was measured in *cold* and *warm* start situations. Cold start happens when the engine is executed the first time after installation. Warm start represents the situation when a pipeline is being reexecuted and no updates are applied to the tools.
+
+| OS      | CPU           | RAM (GB) | Disk | Download speed | Cold start | Warm start |
+|---------|---------------|----------|------|----------------|------------|------------|
+| Windows | Intel core i5 | 8        | SSD  | 93.72 Mbps     | 4m45s      | 40s        |
+| Windows |               |          | SSD  |                |            |            |
+| OSX     |               |          | SSD  |                |            |            |
+
+As expected, a cold start takes extra time because of intial setup and download of the tools used in the examples [pipeline](https://link.inesc-id.pt/pipes/example/pipeline.pipes).
 
 ##  Appendix: Libraries dependencies
 
