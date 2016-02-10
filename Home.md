@@ -42,7 +42,7 @@ After these steps you should have the following file tree:
     |-- engine-1.0\
        |-- NGSPipesEngineExecutor\ 
           |-- NGSPipesEngineExecutor.vbox
-          |-- NGSPipesEngineExecutor.dvi       |-- bin
+          |-- NGSPipesEngineExecutor.vdi
        |-- bin\
           |-- engine        (CUI OSX/Linux run script)
           |-- engine.bat    (CUI Window run script)
