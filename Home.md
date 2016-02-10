@@ -1,10 +1,10 @@
 # NGSPipes engine
 
-The _NGSPipes engine_ starts with a pipeline description and transform it into a sequence of calls to the designated tools. After this, _NGSPipes engine_ automatically configures and executes each tool in isolation from the remaining system environment (using a dedicated virtual machine).
+The _NGSPipes engine_ starts with a pipeline description and transform it into a sequence of calls to the designated tools. After this, the _NGSPipes engine_ automatically configures and executes each tool in isolation from the remaining system environment (using a dedicated virtual machine).
 
-The _NGSPipes engine_ is available in two flavors: a command line user interface (CUI) and a graphic user interface (GUI). The first is ideal to use when running on remote servers (either physical or deployed as virtual machines in the cloud). The second one is to be used in systems where a graphical display is available.
+The _NGSPipes engine_ is available in two flavors: a command line user interface (CUI) and a graphic user interface (GUI). The first is ideal to use when running on remote servers (either physical or deployed as virtual machines in the cloud), although it can also run locally. The second one can be used in systems where a graphical display is available.
 
-The following sections show how to run the engine. To build from source code please follow these [instructions](https://github.com/ngspipes/engine/wiki/Instructions-to-build-NGS-Pipes-Engine-from-source-code).
+The following sections shows how to run the engine. To build from source code please follow these [instructions](https://github.com/ngspipes/engine/wiki/Instructions-to-build-NGS-Pipes-Engine-from-source-code).
 
 ## Index
 
@@ -25,15 +25,32 @@ The following sections show how to run the engine. To build from source code ple
 The machine where _NGSPipe engine_ is to be executed needs the following tools:
 
 * Java 8 Development Kit (http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html).
-* VirtualBox version >= 5.0 (https://www.virtualbox.org/wiki/Downloads). NOTE: Ensure the command `VBoxManage` can be found by the *command line* of your operating system
+* VirtualBox version >= 5.0 (https://www.virtualbox.org/wiki/Downloads). NOTE: Ensure the command `VBoxManage` can be found by the *command line* of your operating system.
 
 ##  <a name="install"></a>2. Install NGSPipes Engine
 
-The _NGSPipes engine_ is made of a regular Java application and a VirtualBox's compliant image (also known as _executor_). To deploy this in your system:
+The _NGSPipes engine_ is made of a regular Java application and a VirtualBox's compliant image (also identified as _executor_). To deploy this in your system:
 
 1. Download [engine-1.0-zip](http://link.inesc-id.pt/pipes/engine-1.0.zip) from our file server and uncompress to a working directory (`WD`)
 1. download the _executor_ image from [here](http://link.inesc-id.pt/pipes/NGSPipesEngineExecutor.zip) and uncompress to your work directory (`WD`)
 1. follow the instructions bellow to either run in a system in a [text console](#console) or with a [graphical interface](#ui).
+
+After these steps you should have the following file tree:
+
+```
+  WD
+    |-- engine-1.0\
+       |-- bin
+          |-- engine        (CUI OSX/Linux run script)
+          |-- engine.bat    (CUI Window run script)
+          |-- engine-ui     (GUI OSX/Linux run script)
+          |-- engine-ui.bat (GUI Window run script)
+       |-- lib
+          |-- ...
+    |-- NGSPipesEngineExecutor\
+       |-- NGSPipesEngineExecutor.vbox
+       |-- NGSPipesEngineExecutor.dvi
+```
 
 ##  <a name="engine"></a>3. Run the NGSPipes Engine
 
@@ -73,6 +90,13 @@ This is a regular Java application packed as a JAR file. To run, use the followi
 
  `-executor` <arg>   Executor image name. If not present, uses the image located at WD/NGSPipesEngineExecutor.
 
+#### Example
+
+A small example with only manadatory arguments (a more complete description is presented in section [Use Case](#usecase)):
+
+```
+  engine-1.0\bin\engine -in /home/ngs/inputs -out /home/ngs/outputs -pipes pipeline.pipes
+```
 
 ###  <a name="ui"></a>3.2. Engine GUI
 
