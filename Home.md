@@ -32,7 +32,7 @@ The machine where _NGSPipe engine_ is to be executed needs the following tools:
 The _NGSPipes engine_ is made of a regular Java application and a VirtualBox's compliant image (also identified as _executor_). To deploy this in your system:
 
 1. Download [engine-1.0-zip](http://link.inesc-id.pt/pipes/engine-1.0.zip) from our file server and uncompress to a working directory (`WD`)
-1. download the _executor_ image from [here](http://link.inesc-id.pt/pipes/NGSPipesEngineExecutor.zip) and uncompress to your work directory (`WD`)
+1. download the _executor_ image from [here](http://link.inesc-id.pt/pipes/NGSPipesEngineExecutor.zip) and uncompress to your work directory (`WD\engine-1.0\`)
 1. follow the instructions bellow to either run in a system in a [text console](#console) or with a [graphical interface](#ui).
 
 After these steps you should have the following file tree:
@@ -40,16 +40,18 @@ After these steps you should have the following file tree:
 ```
   WD
     |-- engine-1.0\
-       |-- bin
+       |-- NGSPipesEngineExecutor\ 
+          |-- NGSPipesEngineExecutor.vbox
+          |-- NGSPipesEngineExecutor.dvi       |-- bin
+       |-- bin\
           |-- engine        (CUI OSX/Linux run script)
           |-- engine.bat    (CUI Window run script)
           |-- engine-ui     (GUI OSX/Linux run script)
           |-- engine-ui.bat (GUI Window run script)
-       |-- lib
+       |-- lib\
           |-- ...
-    |-- NGSPipesEngineExecutor\
-       |-- NGSPipesEngineExecutor.vbox
-       |-- NGSPipesEngineExecutor.dvi
+    |-- (other files, e.g. the pipeline description)
+
 ```
 
 ##  <a name="engine"></a>3. Run the NGSPipes Engine
@@ -221,17 +223,24 @@ c:\ngspipes\outputs
 
 #### Execution times
 
-The above example was executed using several hardware configurations and operating systems. The execution time was measured in *cold* and *warm* start situations. Cold start happens when the engine is executed the first time after installation. Warm start represents the situation when a pipeline is being reexecuted and no updates are applied to the tools.
+<a href="#exectimes"></a>
+
+The above example was executed using several hardware configurations and operating systems. The execution time was measured in *cold* and *warm* start situations. Cold start happens when the engine is executed the first time after installation. Warm start represents the situation when a pipeline is being re-executed and no updates are applied to the tools.
 
 | OS      | CPU           | RAM (GB) | Disk | Download speed* | Cold start | Warm start |
 |---------|---------------|----------|------|-----------------|------------|------------|
-| Windows | Intel core i5 | 8        | SSD  | 93.72 Mbps      | 4m45s      | 40s        |
+| Windows | Intel Core i5 |    8     | SSD  |   93.72 Mbps    |   4m45s    |    40s     |
 | Windows |               |          | SSD  |                 |            |            |
 | OSX     |               |          | SSD  |                 |            |            |
 
 <sub>(*) [http://www.speedtest.net/](http://www.speedtest.net/)</sub>
 
-As expected, a cold start takes an extra time because of intial setup and download of the tools used in the examples [pipeline](https://link.inesc-id.pt/pipes/example/pipeline.pipes). Warm start is the common execution scenario, where times can vary depending only on the input data and resources assigned to the execution image (CPU (`-cpu`) and memory (-memory)).
+As expected, a cold start takes an extra time because of intial setup and download of the tools used in the [pipeline](https://link.inesc-id.pt/pipes/example/pipeline.pipes). Warm start is the common execution scenario, where times can vary depending on:
+
+* the size of the input data;
+* the number of tools and commands used in pipeline;
+* the input data and resources assigned to the execution image (CPU (`-cpus`) and memory (`-mem`)).
+
 
 ##  Appendix: Libraries dependencies
 
