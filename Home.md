@@ -223,13 +223,15 @@ c:\ngspipes\outputs
 
 The above example was executed using several hardware configurations and operating systems. The execution time was measured in *cold* and *warm* start situations. Cold start happens when the engine is executed the first time after installation. Warm start represents the situation when a pipeline is being reexecuted and no updates are applied to the tools.
 
-| OS      | CPU           | RAM (GB) | Disk | Download speed | Cold start | Warm start |
-|---------|---------------|----------|------|----------------|------------|------------|
-| Windows | Intel core i5 | 8        | SSD  | 93.72 Mbps     | 4m45s      | 40s        |
-| Windows |               |          | SSD  |                |            |            |
-| OSX     |               |          | SSD  |                |            |            |
+| OS      | CPU           | RAM (GB) | Disk | Download speed* | Cold start | Warm start |
+|---------|---------------|----------|------|-----------------|------------|------------|
+| Windows | Intel core i5 | 8        | SSD  | 93.72 Mbps      | 4m45s      | 40s        |
+| Windows |               |          | SSD  |                 |            |            |
+| OSX     |               |          | SSD  |                 |            |            |
 
-As expected, a cold start takes extra time because of intial setup and download of the tools used in the examples [pipeline](https://link.inesc-id.pt/pipes/example/pipeline.pipes).
+<sub>(*) [http://www.speedtest.net/](http://www.speedtest.net/)</sub>
+
+As expected, a cold start takes an extra time because of intial setup and download of the tools used in the examples [pipeline](https://link.inesc-id.pt/pipes/example/pipeline.pipes). Warm start is the common execution scenario, where times can vary depending only on the input data and resources assigned to the execution image (CPU (`-cpu`) and memory (-memory)).
 
 ##  Appendix: Libraries dependencies
 
