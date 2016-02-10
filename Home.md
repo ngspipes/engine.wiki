@@ -220,8 +220,11 @@ c:\ngspipes\outputs
    |-- allrefs.phr
    |-- allrefs.pin
    |-- allrefs.psq
+   |-- filtered.fastq
    |-- \velvetdir
       |-- Log
+      |-- Roadmaps
+      |-- Sequences
 ```
 
 #### Execution times
@@ -232,7 +235,7 @@ The above example was executed using several hardware configurations and operati
 
 | OS      | CPU           | RAM (GB) | Disk | Download speed* | Cold start | Warm start |
 |---------|---------------|----------|------|-----------------|------------|------------|
-| Windows | Intel Core i5 |    8     | SSD  |   93.72 Mbps    |   4m45s    |    40s     |
+| Windows | Intel Core i5 |    8     | SSD  |   93.72 Mbps    |   xxxxx    |    xxxxx   |
 | Windows |               |          | SSD  |                 |            |            |
 | OSX     |               |          | SSD  |                 |            |            |
 
