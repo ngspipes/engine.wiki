@@ -144,7 +144,7 @@ The following use case executes the pipeline described in the [DSL section](http
 
 * Check if the [requirements](#requirements) are met and that the engine and executor image are [installed](#install).
 * Download the pipeline [here](https://link.inesc-id.pt/pipes/example/pipeline.pipes) and save it as `pipeline.pipes` to the working directory. The following examples assume the working directory is `c:\ngspipes`.
-* Download the input data [here](https://link.inesc-id.pt/pipes/example/) (*Deep sequencing within the Streptococcus pneumoniae antibiotic resistant pandemic clone PMEN1*) and place it at `inputs` directory (other name can be chosen). Extra information on how this data was obtained can be obtained [here](https://link.inesc-id.pt/pipes/data/).
+* Download the input data [sample](https://link.inesc-id.pt/pipes/example/) and place it at `inputs` directory (other name can be chosen). This data set comes from the [NCBI SRA](http://trace.ncbi.nlm.nih.gov/Traces/sra/?run=ERR406040), being part of a project on *deep sequencing within the Streptococcus pneumoniae antibiotic resistant pandemic clone PMEN1*. Extra information on how this data was obtained can be obtained [here](https://link.inesc-id.pt/pipes/data/).
 
 After unziping file `ERR406040.fastq.zip` the directory content will look like:
 
