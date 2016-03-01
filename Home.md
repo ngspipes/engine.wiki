@@ -97,7 +97,7 @@ This is a regular Java application packed as a JAR file. To run, use the followi
 A small example with only manadatory arguments (a more complete description is presented in section [Use Case](#usecase)):
 
 ```
-  engine-1.0\bin\engine -in /home/ngs/inputs -out /home/ngs/outputs -pipes pipeline.pipes
+  engine-1.0/bin/engine -in /home/ngs/inputs -out /home/ngs/outputs -pipes pipeline.pipes
 ```
 
 ###  <a name="ui"></a>3.2. Engine GUI
