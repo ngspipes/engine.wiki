@@ -244,11 +244,11 @@ ngs@server:/home/ngspipes$engine-1.0/bin/engine -in /home/ngspipes/inputs -out /
 
 The folowing table shows execution times measured on *cold* and *warm* start situations. Cold start happens when the engine is executed the first time after installation. Warm start represents the situation when a pipeline is being re-executed and no updates are necessary to the tools.
 
-| OS      | CPU           | RAM (GB) | Disk | Download speed* | Cold start | Warm start |
-|---------|---------------|----------|------|-----------------|------------|------------|
-| Windows | Intel Core i5 |    8     | SSD  |   93.72 Mbps    |   xxxxx    |    xxxxx   |
-| Windows |               |          | SSD  |                 |            |            |
-| OSX     |               |          | SSD  |                 |            |            |
+| OS          | CPU                 | RAM (GB) | Disk | Cold start | Warm start |
+|-------------|---------------------|----------|------|------------|------------|
+| Windows 10  | Intel i5 @ 2.53 Ghz |    8     | SSD  |   30 min.  |   22 min.  |
+| Windows 10  | Intel i7 @ 3.5 Ghz  |    16    | HDD  |   23 min.  |   16 min.  |
+| OSX         |                     |          | SSD  |            |            |
 
 <sub>(*) [http://www.speedtest.net/](http://www.speedtest.net/)</sub>
 
