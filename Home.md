@@ -136,7 +136,7 @@ Then select the button "Open anyway"
  
 **Figure 3**
  
-
+**Notice that depending on the MAC OS version, it may be necessary to unlock to make changes and to select the option "Allow apps downloaded from Anywhere**
  
 
 #### Screen shots
