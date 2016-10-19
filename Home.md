@@ -104,7 +104,12 @@ A small example with only manadatory arguments (a more complete description is p
 
 The next figure shows an error report from the pipeline engine when executing a pipeline where a mandatory argument is not specified.
 
-[[EngineMustUseArgument-CMD]]
+[[EngineMustUseArgument-CMD.png]
+
+The next figure shows an error report from the pipeline engine when executing a pipeline where an argument is uses with a non-compatible value type, according to the tool's specification.
+
+[[EngineWrongArgument-CMD.png]
+
 
 ###  <a name="ui"></a>3.2. Engine GUI
 
