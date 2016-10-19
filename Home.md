@@ -165,6 +165,10 @@ When an engine instance is selected and the "Run Pipeline" button is pressed, th
 
 [[screen-execute.png]]
 
+#### Error reporting
+
+
+
 ###  <a name="usecase"></a> 3.3. Use case
 
 The following use case executes the pipeline described in the [DSL section](https://github.com/ngspipes/dsl/wiki#head3) using the console version of *NGSEngine*. The tools' repository used in the pipeline is [https://github.com/ngspipes/repository](https://github.com/ngspipes/repository). It has metadata for the tools *Trimmomatic*, *Velvet* and *Blast*.
