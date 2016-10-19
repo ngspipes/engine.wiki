@@ -100,6 +100,12 @@ A small example with only manadatory arguments (a more complete description is p
   engine-1.0/bin/engine -in /home/ngs/inputs -out /home/ngs/outputs -pipes pipeline.pipes
 ```
 
+#### Error reporting 
+
+The next figure shows an error report from the pipeline engine when executing a pipeline where a mandatory argument is not specified.
+
+[[EngineMustUseArgument-CMD]]
+
 ###  <a name="ui"></a>3.2. Engine GUI
 
 The GUI version of the _NGSPipes Engine_ allows the same operations but using a graphical interface. When installed at a working directory (`WD`), the tool can be executed in the file explorer of your operating system:
