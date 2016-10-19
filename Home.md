@@ -175,7 +175,7 @@ When an engine instance is selected and the "Run Pipeline" button is pressed, th
 
 Errors can occur during the execution of a pipeline. For example, the next figure shows an error related to a mandatory argument that is not specified.
 
-[[EngineMustUseArgument.png]]
+[[EngineMustUseArgument-CMD.png]]
 
 The next figure shows an error related to a mismatch between the type of value used in the pipline and the type of parameter that is present in the specification of the tool.
 
