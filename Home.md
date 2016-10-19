@@ -167,6 +167,14 @@ When an engine instance is selected and the "Run Pipeline" button is pressed, th
 
 #### Error reporting
 
+Errors can occur during the execution of a pipeline. For example, the next figure shows an error related to a mandatory argument that is not specified.
+
+[[EngineMustUseArgument.png]]
+
+The next figure shows an error related to a mismatch between the type of value used in the pipline and the type of parameter that is present in the specification of the tool.
+
+[[EngineWrongArgument.1.png]]
+
 
 
 ###  <a name="usecase"></a> 3.3. Use case
